@@ -1,0 +1,9 @@
+/c2/simple/ /c1/simple/ 200
+/c2/standard/ /c1/standard/ 200
+/c2/standard/* /c1/standard/:splat 200
+/c3/simple/ /c1/simple/ 200
+/c3/standard/ /c1/standard/ 200
+/c3/standard/* /c1/standard/:splat 200
+/c4/simple/ /c1/simple/ 200
+/c4/standard/ /c1/standard/ 200
+/c4/standard/* /c1/standard/:splat 200
