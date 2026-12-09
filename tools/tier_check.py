@@ -18,9 +18,9 @@ def measure(d):
         body = s.split("<body", 1)[-1]
         dp = len(re.findall(r"<[a-z]+[^>]*\bdata-page\b", body))
         pages += dp or 1
-        for m in re.findall(r'(?:src="|url\(["\']?|data-ph=")([^"\')]+\.(?:jpe?g|png|webp|mp4))', s):
+        for m in re.findall(r'(?:src="|url\(["\']?)([^"\')]+\.(?:jpe?g|png|webp|mp4))', s):
             if not re.search(r"icon|favicon|logo", m): photos.add(m.split("?")[0])
-        for m in re.findall(r'data-ph="([^"]+)"', s): photos.add("ph:" + m)
+        # data-ph（店の写真に差し替える名前）は、同じ img の src で数えるので数えない（二重に数えない）
         for m in re.findall(r'https://images\.unsplash\.com/(photo-[\w-]+)', s): photos.add("unsplash:" + m)
         sections += len(re.findall(r"<section\b", body))
         forms += len(re.findall(r"<form\b", body))
