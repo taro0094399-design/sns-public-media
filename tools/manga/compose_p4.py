@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw, ImageFilter
 from panel import *
 from panel import _lines_w
 A = 'art/'
-OUT = 'out3/'
+OUT = 'out4/'
 M = 36; G = 18; SAFE = 90
 which = sys.argv[1:] or [str(i) for i in range(1, 11)]
 RED = (178, 74, 60)
@@ -103,13 +103,31 @@ def say(pg, center, t, size=30, to=None, panel=None, margin=16, **kw):
         if panel:
             tx = min(max(tx, panel[0] + 8), panel[2] - 8); ty = min(max(ty, panel[1] + 8), panel[3] - 8)
         tip = (tx, ty)
-        bx = x + math.cos(ang) * rx * .72; by = y + math.sin(ang) * ry * .72
-        px, py = -math.sin(ang) * 18, math.cos(ang) * 18
-        tri = [(bx + px, by + py), (tx, ty), (bx - px, by - py)]
-        d.polygon(tri, fill='white', outline=INK); d.line(tri, fill=INK, width=4)
-    d.ellipse(box, fill='white', outline=INK, width=4)
-    if to:
-        d.polygon([tri[0], (bx + (x - bx) * .25, by + (y - by) * .25), tri[2]], fill='white')
+    # 輪郭は1本：楕円の点を、しっぽの向きの近くだけ先端へなめらかに引き寄せる
+    pts = []
+    N = 360
+    a_t = math.atan2((tip[1] - y) / ry, (tip[0] - x) / rx) if to else None
+    wdt = .42
+    for i in range(N):
+        th = 2 * math.pi * i / N
+        px, py = x + rx * math.cos(th), y + ry * math.sin(th)
+        if to:
+            dth = (th - a_t + math.pi) % (2 * math.pi) - math.pi
+            if abs(dth) < wdt:
+                g = (1 - abs(dth) / wdt) ** 2.2
+                ex0, ey0 = x + rx * math.cos(a_t), y + ry * math.sin(a_t)
+                px += (tip[0] - ex0) * g; py += (tip[1] - ey0) * g
+        pts.append((px, py))
+    sc = 3
+    xs = [p[0] for p in pts]; ys = [p[1] for p in pts]
+    X0, Y0 = int(min(xs)) - 8, int(min(ys)) - 8; X1, Y1 = int(max(xs)) + 8, int(max(ys)) + 8
+    lay = Image.new('RGBA', ((X1 - X0) * sc, (Y1 - Y0) * sc), (0, 0, 0, 0))
+    dl = ImageDraw.Draw(lay)
+    sp = [((px - X0) * sc, (py - Y0) * sc) for px, py in pts]
+    dl.polygon(sp, fill=(255, 255, 255, 255))
+    dl.line(sp + [sp[0]], fill=INK + (255,) if len(INK) == 3 else INK, width=4 * sc, joint='curve')
+    lay = lay.resize((X1 - X0, Y1 - Y0), Image.LANCZOS)
+    pg.paste(lay, (X0, Y0), lay)
     text(pg, (x, y + size * 0.05), t, size, INK)
     BUBBLES.append((pg, box, t.replace('\n', ''), tip))
     return box
@@ -194,7 +212,7 @@ if '2' in which:
         ('その条件なら、', INK, 34), ('SNSでもブログでもなく、', INK, 34), ('最初は', INK, 34),
         ('「自分の棚卸し」', ORANGE, 52), ('から始めましょう。', INK, 34)])
     R = (578, 628, W - M, 980); mp = facep(pg, R, 'n1', at=(.70, .45))
-    say(pg, (715, 735), '……\nたなおろし？', 28, to=mouth(mp, 'n1'), panel=R)
+    say(pg, (715, 735), 'たなおろし？', 28, to=mouth(mp, 'n1'), panel=R)
     L_ = (M, 628, 560, 980); mp = facep(pg, L_, 'n2', at=(.30, .45))
     say(pg, (448, 760), '稼ぎ方を\n聞いたのに', 28, to=mouth(mp, 'n2'), panel=L_)
     ai_card(pg, (M, 998, W - M, H - M), [
@@ -216,7 +234,7 @@ if '3' in which:
     I = (M + 14, H - M - 230, M + 400, H - M - 14)
     ImageDraw.Draw(pg).rectangle((I[0] - 8, I[1] - 8, I[2] + 8, I[3] + 8), fill='white')
     mp = facep(pg, I, 'm3', at=(.74, .48), zoom=1.2)
-    say(pg, (I[0] + 95, I[1] + 110), '……\nたしかに', 28, to=mouth(mp, 'm3'), panel=I, margin=10)
+    say(pg, (I[0] + 95, I[1] + 110), 'たしかに', 28, to=mouth(mp, 'm3'), panel=I, margin=10)
     check(pg, 'p3'); save(3, pg)
 
 # ---------- 4 解説：なぜ棚卸しから ----------
@@ -239,7 +257,7 @@ if '4' in which:
     g = ap('G').resize((340, 340))
     mask = Image.eval(g.convert('L'), lambda v: 0 if v > 246 else 255).filter(ImageFilter.MaxFilter(3))
     pg.paste(g, (W - 360, H - 345), mask)
-    bubble(pg, (420, 1150), '材料を渡すのは、\nこっちの仕事か', 36, tail=(690, 1150))
+    say(pg, (420, 1150), '材料を渡すのは、\nこっちの仕事か', 36, to=(820, 1110))
     save(4, pg)
 
 # ---------- 5 夫婦で書き出す（右→左・上→下） ----------
@@ -255,7 +273,7 @@ if '5' in which:
     say(pg, (590, 940), '人によく\n頼まれることは、\nだいたい\n得意なことだよ', 28, to=mouth(mp, 'k3'), panel=R)
     facep(pg, (M, 788, 402, 1110), 'h1', at=(.6, .5))
     R = (566, 1128, W - M, H - M); mp = facep(pg, R, 'n1', at=(.74, .42))
-    say(pg, (690, 1220), '……\n頼まれること', 28, to=mouth(mp, 'n1'), panel=R)
+    say(pg, (690, 1220), '頼まれること', 28, to=mouth(mp, 'n1'), panel=R)
     fill_poly(pg, rect(M, 1128, 548, H - M), ap('E'), focus=(.40, .76), zoom=2.4)
     check(pg, 'p5'); save(5, pg)
 
@@ -280,7 +298,7 @@ if '6' in which:
     g = ap('G').resize((320, 320))
     mask = Image.eval(g.convert('L'), lambda v: 0 if v > 246 else 255).filter(ImageFilter.MaxFilter(3))
     pg.paste(g, (W - 340, H - 325), mask)
-    bubble(pg, (440, 1160), '③が、\n意外と大事', 38, tail=(690, 1170))
+    say(pg, (460, 1160), '③が、\n意外と大事', 38, to=(830, 1120))
     save(6, pg)
 
 # ---------- 7 保存用：AIへの質問文 ----------
