@@ -5,8 +5,9 @@ Museの条件（12/9 01:24）：具体例を実話にしない／質問文は大
 import sys, random
 from PIL import Image, ImageDraw, ImageFilter
 from panel import *
+from panel import _lines_w
 A = 'art/'
-OUT = 'out/'
+OUT = 'out3/'
 M = 36; G = 18; SAFE = 90
 which = sys.argv[1:] or [str(i) for i in range(1, 11)]
 RED = (178, 74, 60)
@@ -72,10 +73,50 @@ def facep(pg, box, key, at=(.5, .5), zoom=1.0, flip=False, pad=0):
     PANELS.append((pg, box, n, mp))
     return mp
 
-def say(pg, center, t, size=32, tail=None, **kw):
-    b = bubble(pg, center, t, size, tail=tail, **kw)
-    BUBBLES.append((pg, b, t.replace('\n', ''), tail))
-    return b
+def say(pg, center, t, size=30, to=None, panel=None, margin=16, **kw):
+    """吹き出し（v3）：しっぽは必ず話し手（to）へ。コマ（panel）の内側に余白 margin を残して収める"""
+    import math
+    lines = t.split('\n'); tw = _lines_w(lines, size); th = size * 1.38 * len(lines)
+    rx = (tw / 2 + 20) * 1.12; ry = (th / 2 + 16) * 1.18
+    x, y = center
+    if panel:
+        x = min(max(x, panel[0] + margin + rx), panel[2] - margin - rx)
+        y = min(max(y, panel[1] + margin + ry), panel[3] - margin - ry)
+    box = (x - rx, y - ry, x + rx, y + ry)
+    d = ImageDraw.Draw(pg); tip = None
+    if to:
+        ang = math.atan2(to[1] - y, to[0] - x)
+        ex = x + math.cos(ang) * rx; ey = y + math.sin(ang) * ry
+        rects = []
+        for (p, bx_, n, mpp) in PANELS:
+            if p is not pg: continue
+            for r in PEOPLE.get(n, []):
+                a0, b0 = mpp(r[0], r[1]); a1, b1 = mpp(r[2], r[3])
+                rects.append((min(a0, a1), b0, max(a0, a1), b1))
+        L = 0
+        while L < 60:
+            qx, qy = ex + math.cos(ang) * (L + 10), ey + math.sin(ang) * (L + 10)
+            if any(r[0] < qx < r[2] and r[1] < qy < r[3] for r in rects): break
+            L += 2
+        L = max(L, 22)
+        tx, ty = ex + math.cos(ang) * L, ey + math.sin(ang) * L
+        if panel:
+            tx = min(max(tx, panel[0] + 8), panel[2] - 8); ty = min(max(ty, panel[1] + 8), panel[3] - 8)
+        tip = (tx, ty)
+        bx = x + math.cos(ang) * rx * .72; by = y + math.sin(ang) * ry * .72
+        px, py = -math.sin(ang) * 18, math.cos(ang) * 18
+        tri = [(bx + px, by + py), (tx, ty), (bx - px, by - py)]
+        d.polygon(tri, fill='white', outline=INK); d.line(tri, fill=INK, width=4)
+    d.ellipse(box, fill='white', outline=INK, width=4)
+    if to:
+        d.polygon([tri[0], (bx + (x - bx) * .25, by + (y - by) * .25), tri[2]], fill='white')
+    text(pg, (x, y + size * 0.05), t, size, INK)
+    BUBBLES.append((pg, box, t.replace('\n', ''), tip))
+    return box
+
+def mouth(mp, key, dy=.08):
+    fx, fy = FACE[key]
+    return mp(fx, fy + dy)
 
 def check(pg, label):
     """吹き出し・ナレーションが人物の四角にかかっていないか（コマの中だけで判定）"""
@@ -91,6 +132,8 @@ def check(pg, label):
                 ix1 = min(bb[2], rx1, box[2]); iy1 = min(bb[3], ry1, box[3])
                 if ix1 - ix0 > 3 and iy1 - iy0 > 3:
                     bad.append((t[:8], n, int(ix1 - ix0), int(iy1 - iy0)))
+                if tail and rx0 + 4 < tail[0] < rx1 - 4 and ry0 + 4 < tail[1] < ry1 - 4 and box[0] <= tail[0] <= box[2] and box[1] <= tail[1] <= box[3]:
+                    bad.append((t[:8], n, 'しっぽの先が人物の中'))
     print(label, 'かぶり:', bad if bad else 'なし')
     return bad
 
@@ -150,10 +193,10 @@ if '2' in which:
     ai_card(pg, (418, M, W - M, 610), [
         ('その条件なら、', INK, 34), ('SNSでもブログでもなく、', INK, 34), ('最初は', INK, 34),
         ('「自分の棚卸し」', ORANGE, 52), ('から始めましょう。', INK, 34)])
-    facep(pg, (578, 628, W - M, 980), 'n1', at=(.70, .45))
-    say(pg, (684, 742), '……\nたな\nおろし？', 32, tail=(815, 760))
-    facep(pg, (M, 628, 560, 980), 'n2', at=(.30, .45))
-    say(pg, (455, 765), '稼ぎ方を\n聞いたん\nだけど…', 30, tail=(350, 790))
+    R = (578, 628, W - M, 980); mp = facep(pg, R, 'n1', at=(.70, .45))
+    say(pg, (715, 735), '……\nたなおろし？', 28, to=mouth(mp, 'n1'), panel=R)
+    L_ = (M, 628, 560, 980); mp = facep(pg, L_, 'n2', at=(.30, .45))
+    say(pg, (448, 760), '稼ぎ方を\n聞いたのに', 28, to=mouth(mp, 'n2'), panel=L_)
     ai_card(pg, (M, 998, W - M, H - M), [
         'あなたのことを知らないまま答えると、', '“よくある誰か”向けの答えしか', '出せません。'], size=38)
     check(pg, 'p2'); save(2, pg)
@@ -161,16 +204,19 @@ if '2' in which:
 # ---------- 3 ママに見せる（右→左・上→下） ----------
 if '3' in which:
     pg = page()
-    facep(pg, (M, M, W - M, 520), 'm1', at=(.39, .70))
+    T = (M, M, W - M, 520); mp = facep(pg, T, 'm1', at=(.39, .70))
     nar(pg, (SAFE, 58), '次の朝', 30)
-    say(pg, (600, 150), 'AIに、こう言われた', 30, tail=(470, 245))
-    facep(pg, (548, 538, W - M, 840), 'm2', at=(.23, .45))
-    say(pg, (905, 690), 'へえ、\nちゃんと\n聞いて\nくるんだ', 30, tail=(790, 700))
-    facep(pg, (M, 538, 530, 840), 'm3', at=(.74, .45))
-    say(pg, (140, 630), '肩すかし\nだよ…', 30, tail=(236, 650))
-    facep(pg, (M, 858, W - M, H - M), 'm4', at=(.80, .42))
-    say(pg, (430, 975), 'でも病院だって、\n問診なしで\n薬は出さないよね', 36, tail=(600, 1010))
-    say(pg, (190, 1225), '……たしかに', 30, tail=(M + 4, 1260))
+    say(pg, (610, 140), 'AIに、こう言われた', 30, to=mouth(mp, 'm1', .02), panel=T)
+    R = (548, 538, W - M, 840); mp = facep(pg, R, 'm2', at=(.23, .45))
+    say(pg, (905, 690), 'へえ、ちゃんと\n聞いてくるんだ', 28, to=mouth(mp, 'm2'), panel=R)
+    L_ = (M, 538, 530, 840); mp = facep(pg, L_, 'm3', at=(.74, .45))
+    say(pg, (150, 630), '肩すかし\nだよ…', 30, to=mouth(mp, 'm3'), panel=L_)
+    B = (M, 858, W - M, H - M); mp = facep(pg, B, 'm4', at=(.80, .42))
+    say(pg, (440, 960), 'でも病院だって、\n問診なしで\n薬は出さないよね', 34, to=mouth(mp, 'm4'), panel=B)
+    I = (M + 14, H - M - 230, M + 400, H - M - 14)
+    ImageDraw.Draw(pg).rectangle((I[0] - 8, I[1] - 8, I[2] + 8, I[3] + 8), fill='white')
+    mp = facep(pg, I, 'm3', at=(.74, .48), zoom=1.2)
+    say(pg, (I[0] + 95, I[1] + 110), '……\nたしかに', 28, to=mouth(mp, 'm3'), panel=I, margin=10)
     check(pg, 'p3'); save(3, pg)
 
 # ---------- 4 解説：なぜ棚卸しから ----------
@@ -201,15 +247,15 @@ if '5' in which:
     pg = page()
     facep(pg, (M, M, W - M, 450), 'E_papa', at=(.38, .30), zoom=1.0)
     nar(pg, (SAFE - 30, 54), 'その夜。\nタイマー15分', 28)
-    facep(pg, (566, 468, W - M, 770), 'k1', at=(.73, .45))
-    say(pg, (690, 600), '得意な\nこと？\n…ないよ', 30, tail=(800, 620))
-    facep(pg, (M, 468, 548, 770), 'k2', at=(.25, .45))
-    say(pg, (420, 600), 'ないことは\nないでしょ', 30, tail=(300, 630))
-    facep(pg, (420, 788, W - M, 1110), 'k3', at=(.79, .45))
-    say(pg, (592, 925), '人によく\n頼まれることは、\nだいたい\n得意なことだよ', 28, tail=(740, 900))
-    facep(pg, (M, 788, 402, 1110), 'n1', at=(.6, .5))
-    facep(pg, (566, 1128, W - M, H - M), 'n2', at=(.76, .42), flip=True)
-    say(pg, (661, 1215), '頼まれる\nこと…', 28, tail=(760, 1235))
+    R = (566, 468, W - M, 770); mp = facep(pg, R, 'k1', at=(.73, .45))
+    say(pg, (680, 600), '得意なこと？\n…ないよ', 28, to=mouth(mp, 'k1'), panel=R)
+    L_ = (M, 468, 548, 770); mp = facep(pg, L_, 'k2', at=(.25, .45))
+    say(pg, (380, 600), 'ないことは\nないでしょ', 30, to=mouth(mp, 'k2'), panel=L_)
+    R = (420, 788, W - M, 1110); mp = facep(pg, R, 'k3', at=(.79, .45))
+    say(pg, (590, 940), '人によく\n頼まれることは、\nだいたい\n得意なことだよ', 28, to=mouth(mp, 'k3'), panel=R)
+    facep(pg, (M, 788, 402, 1110), 'h1', at=(.6, .5))
+    R = (566, 1128, W - M, H - M); mp = facep(pg, R, 'n1', at=(.74, .42))
+    say(pg, (690, 1220), '……\n頼まれること', 28, to=mouth(mp, 'n1'), panel=R)
     fill_poly(pg, rect(M, 1128, 548, H - M), ap('E'), focus=(.40, .76), zoom=2.4)
     check(pg, 'p5'); save(5, pg)
 
@@ -264,20 +310,20 @@ if '8' in which:
     ai_card(pg, (M, 438, W - M, 800), [
         'ありがとうございます。', '2つだけ質問させてください。',
         ('① スマホとパソコン、どちらで作業しますか？', INK, 33), ('② 顔や名前を出すのは大丈夫ですか？', INK, 33)], size=36)
-    facep(pg, (548, 818, W - M, 1070), 'q1', at=(.73, .45))
-    say(pg, (680, 920), '質問して\nきた…', 30, tail=(790, 940))
-    facep(pg, (M, 818, 530, 1070), 'q2', at=(.25, .45))
-    say(pg, (410, 920), '面接\nみたいだね', 30, tail=(290, 940))
-    facep(pg, (M, 1088, W - M, H - M), 'q3', at=(.73, .55))
-    say(pg, (330, 1200), 'パソコン。\n顔は出したくない', 34, tail=(540, 1210))
+    R = (548, 818, W - M, 1070); mp = facep(pg, R, 'q1', at=(.73, .45))
+    say(pg, (680, 930), '逆に\n質問された', 30, to=mouth(mp, 'q1'), panel=R)
+    L_ = (M, 818, 530, 1070); mp = facep(pg, L_, 'q2', at=(.25, .45))
+    say(pg, (400, 930), 'まるで\n面接だね', 30, to=mouth(mp, 'q2'), panel=L_)
+    B = (M, 1088, W - M, H - M); mp = facep(pg, B, 'q3', at=(.73, .55))
+    say(pg, (330, 1200), 'パソコン。\n顔は出したくない', 34, to=mouth(mp, 'q3', .10), panel=B)
     check(pg, 'p8'); save(8, pg)
 
 # ---------- 9 引き：3つの稼ぎ方（伏せる・右→左） ----------
 if '9' in which:
     pg = page()
-    fill_poly(pg, rect(630, M, W - M, 330), ap('A'), focus=(.75, .6), zoom=2.6)
-    sfx(pg, (835, 120), 'ピコン', 64)
-    facep(pg, (M, M, 612, 330), 'A', at=(.5, .58), zoom=1.8)
+    fill_poly(pg, rect(630, M, W - M, 330), ap('A'), focus=(.80, .64), zoom=2.6)
+    sfx(pg, (735, 105), 'ピコン', 60)
+    facep(pg, (M, M, 612, 330), 'A', at=(.42, .52), zoom=1.45)
     card(pg, (M, 348, W - M, 960), fill='white', outline=INK, w=5, r=30)
     d = ImageDraw.Draw(pg)
     d.text((M + 34, 378), 'AI', font=F(26), fill=(120, 120, 120), anchor='lm')
@@ -288,8 +334,8 @@ if '9' in which:
         text(pg, (M + 60, y), f'{"①②③"[i]}', 40, NAVY, align='l')
         d.rounded_rectangle((M + 130, y - 32, W - M - 60, y + 32), radius=10, fill=(52, 52, 60))
         text(pg, ((M + 130 + W - M - 60) / 2, y), '？？？？？？', 34, (200, 200, 210))
-    facep(pg, (M, 978, W - M, H - M), 'h1', at=(.72, .50))
-    say(pg, (300, 1070), '……3つめ、\nなんで？', 36, tail=(500, 1090))
+    B = (M, 978, W - M, H - M); mp = facep(pg, B, 'h1', at=(.72, .50))
+    say(pg, (300, 1070), '……3つめ、\nなんで？', 36, to=mouth(mp, 'h1'), panel=B)
     nar(pg, (SAFE, 1244), '3つめは、思いもしないものだった', 26)
     check(pg, 'p9'); save(9, pg)
 
