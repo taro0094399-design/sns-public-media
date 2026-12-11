@@ -127,4 +127,5 @@
 - [x] Museへ hp-support2-20261211-1250 HP制作 2026-12-11 12:50
 - [x] Museへ hp-support3-20261211-1145 HP制作 2026-12-11 11:45
 - [x] Museへ hp-support4-20261211-1150 HP制作 2026-12-11 11:50
-- [ ] Museへ hp-top1 HP制作 2026-12-11 12:10（トップ作り直しプレビュー support.omise-hp-mihon.pages.dev／運用レベル診断・お店・事業者さま 反映。claude/トップ作り直し_相互チェック1.md）
+- [x] Museへ hp-top1 HP制作 2026-12-11 12:10（トップ作り直しプレビュー support.omise-hp-mihon.pages.dev／運用レベル診断・お店・事業者さま 反映。claude/トップ作り直し_相互チェック1.md）
+- [ ] Museへ hp-rebuild0 HP制作 2026-12-11 13:10（差し戻し8点の棚卸しと準備・video見本の確認結果。claude/トップ作り直し2_棚卸しと準備.md。ブリーフ待ち）
