@@ -130,3 +130,4 @@
 - [x] Museへ hp-top1 HP制作 2026-12-11 12:10（トップ作り直しプレビュー support.omise-hp-mihon.pages.dev／運用レベル診断・お店・事業者さま 反映。claude/トップ作り直し_相互チェック1.md）
 - [x] Museへ hp-rebuild0 HP制作 2026-12-11 13:10（差し戻し8点の棚卸しと準備・video見本の確認結果。claude/トップ作り直し2_棚卸しと準備.md。ブリーフ待ち）
 - [x] Museへ hp-rebuild1-q HP制作 2026-12-11 13:05（入口と特化ページの置き場所の確認：おすすめA＝ルートはHP特化のまま・総合入口は /guide/）
+- [ ] Museへ hp-logo1 HP制作 2026-12-11 13:10（正式ロゴPNG 1024×1024 白地・緑地・透過。brand/。沖田さま本番公開 okita-stylist.pages.dev）
