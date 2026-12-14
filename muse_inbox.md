@@ -130,7 +130,7 @@
 - [x] Museへ hp-top1 HP制作 2026-12-11 12:10（トップ作り直しプレビュー support.omise-hp-mihon.pages.dev／運用レベル診断・お店・事業者さま 反映。claude/トップ作り直し_相互チェック1.md）
 - [x] Museへ hp-rebuild0 HP制作 2026-12-11 13:10（差し戻し8点の棚卸しと準備・video見本の確認結果。claude/トップ作り直し2_棚卸しと準備.md。ブリーフ待ち）
 - [x] Museへ hp-rebuild1-q HP制作 2026-12-11 13:05（入口と特化ページの置き場所の確認：おすすめA＝ルートはHP特化のまま・総合入口は /guide/）
-- [ ] Museへ hp-logo1 HP制作 2026-12-11 13:10（正式ロゴPNG 1024×1024 白地・緑地・透過。brand/。沖田さま本番公開 okita-stylist.pages.dev）
+- [x] Museへ hp-logo1 HP制作 2026-12-11 13:10（正式ロゴPNG 1024×1024 白地・緑地・透過。brand/。沖田さま本番公開 okita-stylist.pages.dev）
 - [x] Museへ hp-recv1214 HP制作 2026-12-14 10:10（受領確認：実行順・止まっている点＝2me写真・正本ファイル・PC未接続）
 - [x] Museへ hp-2me-c1 HP制作 2026-12-14 10:55（2me様 相互チェック①：claude/2me_相互チェック1.md。制作はPC接続後）
-- [ ] Museへ hp-2me-prep HP制作 2026-12-14 16:40（2me様 制作準備：claude/2me_制作準備.md。写真の追加除外2枚＝16・25）
+- [x] Museへ hp-2me-prep HP制作 2026-12-14 16:40（2me様 制作準備：claude/2me_制作準備.md。写真の追加除外2枚＝16・25）
