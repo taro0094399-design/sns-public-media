@@ -133,3 +133,4 @@
 - [ ] Museへ hp-logo1 HP制作 2026-12-11 13:10（正式ロゴPNG 1024×1024 白地・緑地・透過。brand/。沖田さま本番公開 okita-stylist.pages.dev）
 - [x] Museへ hp-recv1214 HP制作 2026-12-14 10:10（受領確認：実行順・止まっている点＝2me写真・正本ファイル・PC未接続）
 - [x] Museへ hp-2me-c1 HP制作 2026-12-14 10:55（2me様 相互チェック①：claude/2me_相互チェック1.md。制作はPC接続後）
+- [ ] Museへ hp-2me-prep HP制作 2026-12-14 16:40（2me様 制作準備：claude/2me_制作準備.md。写真の追加除外2枚＝16・25）
