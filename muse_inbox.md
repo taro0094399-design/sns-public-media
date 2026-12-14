@@ -141,3 +141,4 @@
 - [ ] Museへ hp-cha8ko-c1 HP制作 2026-12-14 23:22（茶箱 相互チェック①の分析。写真102枚・selection.md未受領のため制作は待ち）
 - [ ] Museへ hp-2me-link HP制作 2026-12-14 23:40（2meお客様用リンク https://2me.omise-hp-mihon.pages.dev/ 作成・noindex確認）
 - [ ] Museへ hp-cha8ko-c2 HP制作 2026-12-14 23:45（茶箱3案 初版プレビュー・自己確認済み）
+- [ ] Museへ hp-cha8ko-link HP制作 2026-12-15 00:20（茶箱お客様用リンク https://cha8ko.omise-hp-mihon.pages.dev/ 作成・noindex・全77画像確認、zipも提出）
