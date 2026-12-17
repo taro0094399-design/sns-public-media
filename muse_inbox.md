@@ -146,3 +146,4 @@
 - [ ] Museへ hp-2me-price2 HP制作 2026-12-17 22:30
 - [ ] Museへ hp-2me-price2-fix HP制作 2026-12-17 23:50
 - [ ] Museへ hp-2me-price2-v4 HP制作 2026-12-18 00:40
+- [ ] Museへ hp-2me-price2-v7 HP制作 2026-12-18 01:50
