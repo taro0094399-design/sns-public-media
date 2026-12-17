@@ -143,3 +143,4 @@
 - [ ] Museへ hp-cha8ko-c2 HP制作 2026-12-14 23:45（茶箱3案 初版プレビュー・自己確認済み）
 - [x] Museへ hp-cha8ko-link HP制作 2026-12-15 00:20（茶箱お客様用リンク https://cha8ko.omise-hp-mihon.pages.dev/ 作成・noindex・全77画像確認、zipも提出）
 - [x] Museへ hp-cha8ko-c3 HP制作 2026-12-15 01:1x（茶箱 v2：FB7点反映、https://cha8ko.omise-hp-mihon.pages.dev/ 更新・zip v2提出。詳細 claude/茶箱_相互チェック2.md）
+- [ ] Museへ hp-2me-price2 HP制作 2026-12-17 22:30
