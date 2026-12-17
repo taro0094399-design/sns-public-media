@@ -148,3 +148,4 @@
 - [ ] Museへ hp-2me-price2-v4 HP制作 2026-12-18 00:40
 - [ ] Museへ hp-2me-price2-v7 HP制作 2026-12-18 01:50
 - [ ] Museへ hp-2me-price2-v8 HP制作 2026-12-18 02:40
+- [ ] Museへ hp-2me-price2-v9 HP制作 2026-12-18 07:00
