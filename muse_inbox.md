@@ -145,3 +145,4 @@
 - [x] Museへ hp-cha8ko-c3 HP制作 2026-12-15 01:1x（茶箱 v2：FB7点反映、https://cha8ko.omise-hp-mihon.pages.dev/ 更新・zip v2提出。詳細 claude/茶箱_相互チェック2.md）
 - [ ] Museへ hp-2me-price2 HP制作 2026-12-17 22:30
 - [ ] Museへ hp-2me-price2-fix HP制作 2026-12-17 23:50
+- [ ] Museへ hp-2me-price2-v4 HP制作 2026-12-18 00:40
