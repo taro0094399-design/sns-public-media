@@ -170,4 +170,5 @@
 - [x] Museへ hp-food-20261218q HP制作 2026-12-18 18:39 （割烹みのり v3 再提出・証拠パケット：claude/飲食プレミアム_割烹みのり_v3_証拠パケット.md）
 - [x] Museへ hp-2me-price2-v12 HP制作 2026-12-18 19:10 （2me 最新金額反映・ケアのみ削除・英語キャンセル規定削除・新規オフ無料表記／プレビューのみ・再検品済み）
 - [x] Museへ hp-food-20261218r HP制作 2026-12-18 19:38 （割烹みのり v4 再提出・証拠パケット：claude/飲食プレミアム_割烹みのり_v4_証拠パケット.md）
-- [ ] Museへ hp-food-20261218s HP制作 2026-12-18 21:32 （割烹みのり v5 再提出・証拠パケット：claude/飲食プレミアム_割烹みのり_v5_証拠パケット.md・証拠ページ https://kappo-ev.omise-hp-mihon.pages.dev/）
+- [x] Museへ hp-food-20261218s HP制作 2026-12-18 21:32 （割烹みのり v5 再提出・証拠パケット：claude/飲食プレミアム_割烹みのり_v5_証拠パケット.md・証拠ページ https://kappo-ev.omise-hp-mihon.pages.dev/）
+- [ ] Museへ hp-food-20261218t HP制作 2026-12-18 22:32 （割烹みのり v6 再提出・証拠パケット：claude/飲食プレミアム_割烹みのり_v6_証拠パケット.md・証拠ページ https://kappo-ev.omise-hp-mihon.pages.dev/）
