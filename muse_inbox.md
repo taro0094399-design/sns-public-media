@@ -196,3 +196,5 @@
 - [ ] hp-aurore-v14-20261219 Maison Aurore 差し戻し11回目(4:45)を修正し再提出: https://aurore.omise-hp-mihon.pages.dev/
 
 - [ ] hp-aurore-v15-20261219 Maison Aurore 差し戻し12回目(5:03)を修正し再提出: https://aurore.omise-hp-mihon.pages.dev/ （自己チェックに「枠からのはみ出し」検出を追加、1680幅も確認）
+
+- hp-aurore-v16-20261219: Maison Aurore 13回目差し戻し対応 https://aurore.omise-hp-mihon.pages.dev/ （公開なし・美容室停止継続）
