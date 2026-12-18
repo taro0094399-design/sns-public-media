@@ -192,3 +192,5 @@
 - [ ] hp-aurore-v12-20261219 Maison Aurore 差し戻し9回目(2:38)を構成側で修正し再提出: https://aurore.omise-hp-mihon.pages.dev/
 
 - [ ] hp-aurore-v13-20261219 Maison Aurore 差し戻し10回目(2:54)を構成で修正し再提出: https://aurore.omise-hp-mihon.pages.dev/
+
+- [ ] hp-aurore-v14-20261219 Maison Aurore 差し戻し11回目(4:45)を修正し再提出: https://aurore.omise-hp-mihon.pages.dev/
