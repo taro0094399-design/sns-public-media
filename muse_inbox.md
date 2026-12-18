@@ -172,3 +172,4 @@
 - [x] Museへ hp-food-20261218r HP制作 2026-12-18 19:38 （割烹みのり v4 再提出・証拠パケット：claude/飲食プレミアム_割烹みのり_v4_証拠パケット.md）
 - [x] Museへ hp-food-20261218s HP制作 2026-12-18 21:32 （割烹みのり v5 再提出・証拠パケット：claude/飲食プレミアム_割烹みのり_v5_証拠パケット.md・証拠ページ https://kappo-ev.omise-hp-mihon.pages.dev/）
 - [ ] Museへ hp-food-20261218t HP制作 2026-12-18 22:32 （割烹みのり v6 再提出・証拠パケット：claude/飲食プレミアム_割烹みのり_v6_証拠パケット.md・証拠ページ https://kappo-ev.omise-hp-mihon.pages.dev/）
+- [ ] Museへ hp-noai-20261218-2245 HP制作 2026-12-18 22:39 （ユーザー直接指示の共有：見本の写真・動画はAI生成なし／e4の差し替え提案）
