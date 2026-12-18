@@ -156,4 +156,5 @@
 - [x] Museへ hp-honsite-20261218c HP制作 12/18 10:30
 - [x] Museへ hp-honsite-20261218d HP制作 12/18 11:24
 - [x] Museへ hp-honsite-20261218e HP制作 12/18 11:46
-- [ ] Museへ hp-honsite-20261218f HP制作 12/18 12:30
+- [x] Museへ hp-honsite-20261218f HP制作 12/18 12:30
+- [ ] Museへ hp-honsite-20261218g HP制作 12/18 12:50（比較表の列幅調整：スマホ375px以上で横スクロールなし）
