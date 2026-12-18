@@ -182,3 +182,5 @@
 - [ ] hp-aurore-v7-20261219 Maison Aurore 差し戻し4回目(0:33)を修正し再提出: https://aurore.omise-hp-mihon.pages.dev/ （予約の日付は1/7〜1/27、月曜1/11・18・25は選べない。12/21・12/28は表示していない）
 
 - [ ] hp-aurore-v8-20261219 Maison Aurore 差し戻し5回目(0:49)を修正し再提出: https://aurore.omise-hp-mihon.pages.dev/
+
+- [ ] hp-aurore-v9-20261219 Maison Aurore 差し戻し6回目(1:08)を修正し再提出: https://aurore.omise-hp-mihon.pages.dev/
