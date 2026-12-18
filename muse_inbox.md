@@ -176,3 +176,5 @@
 - [ ] Museへ hp-aurore-ok-20261218-2342 HP制作 2026-12-18 23:42 （飲食プレミアム Maison Aurore：ユーザーがクオリティOK）
 
 - [ ] hp-aurore-v5-20261218 Maison Aurore 差し戻し2回目(23:43)を修正し再提出: https://aurore.omise-hp-mihon.pages.dev/
+
+- [ ] hp-aurore-v6-20261219 Maison Aurore 差し戻し3回目(12/19 0:00)を修正し再提出: https://aurore.omise-hp-mihon.pages.dev/
