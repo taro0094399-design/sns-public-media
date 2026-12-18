@@ -174,3 +174,5 @@
 - [ ] Museへ hp-food-20261218t HP制作 2026-12-18 22:32 （割烹みのり v6 再提出・証拠パケット：claude/飲食プレミアム_割烹みのり_v6_証拠パケット.md・証拠ページ https://kappo-ev.omise-hp-mihon.pages.dev/）
 - [ ] Museへ hp-noai-20261218-2245 HP制作 2026-12-18 22:39 （ユーザー直接指示の共有：見本の写真・動画はAI生成なし／e4の差し替え提案）
 - [ ] Museへ hp-aurore-ok-20261218-2342 HP制作 2026-12-18 23:42 （飲食プレミアム Maison Aurore：ユーザーがクオリティOK）
+
+- [ ] hp-aurore-v5-20261218 Maison Aurore 差し戻し2回目(23:43)を修正し再提出: https://aurore.omise-hp-mihon.pages.dev/
