@@ -202,3 +202,4 @@
 - hp-aurore-v18-20261219: Maison Aurore 15回目差し戻し対応 https://aurore.omise-hp-mihon.pages.dev/ （公開なし・美容室停止継続）
 - hp-aurore-v19-20261219: Maison Aurore 16回目差し戻し対応 https://aurore.omise-hp-mihon.pages.dev/ （公開なし・美容室停止継続）
 - hp-aurore-v20-20261219: Maison Aurore 17回目差し戻し対応 https://aurore.omise-hp-mihon.pages.dev/ （公開なし・美容室停止継続）
+- hp-aurore-v21-20261219: Maison Aurore 18回目差し戻し対応 https://aurore.omise-hp-mihon.pages.dev/ （公開なし・美容室停止継続）
