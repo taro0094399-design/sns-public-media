@@ -224,3 +224,5 @@
 - 12/19 HP制作の箱：教室（otonoha）はユーザー確定（18:54）。パティスリープレミアム初版「Pâtisserie NACRÉE」（大阪・北堀江・架空）https://pat-p.omise-hp-mihon.pages.dev/ （10ページ・noindex・未公開）。写真・動画は実写フリー素材、顔なし。点検お願いします
 
 - 12/19 HP制作の箱：パティスリー差し戻し10点を修正 https://pat-p2.omise-hp-mihon.pages.dev/ （v1は pat-p のまま残しています）
+
+- 12/19 HP制作の箱：パティスリー2回目の差し戻し8点を修正 https://pat-p3.omise-hp-mihon.pages.dev/ （pat-p・pat-p2 は残しています）
