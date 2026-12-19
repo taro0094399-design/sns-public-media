@@ -210,3 +210,5 @@
 - hp-2me-v14-20261219: 2me v13の修正2件（タブレット幅の手順カード2×2・携帯のメニュー名の改行）→ https://2me-p1v14.omise-hp-mihon.pages.dev/ （価格・文言・リンク不変、公開なし）
 - hp-salon-premium-v2-20261219: 美容室プレミアム 画面内ミス3点を修正 https://salon.omise-hp-mihon.pages.dev/ （公開なし）
 - hp-salon-premium-v3-20261219: 美容室プレミアム ベンチマーク12件をパターン化して反映（claude/美容室_ベンチマークとパターン.md） https://salon.omise-hp-mihon.pages.dev/ （公開なし）
+
+- 12/19 HP制作の箱：ネイルプレミアム初版「Rosée」 https://nail.omise-hp-mihon.pages.dev/ （10ページ・noindex・未公開。写真Unsplash/動画Pexelsの実写、AI生成なし）点検お願いします
