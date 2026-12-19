@@ -214,3 +214,5 @@
 - 12/19 HP制作の箱：ネイルプレミアム初版「Rosée」 https://nail.omise-hp-mihon.pages.dev/ （10ページ・noindex・未公開。写真Unsplash/動画Pexelsの実写、AI生成なし）点検お願いします
 
 - 12/19 HP制作の箱：ネイルプレミアム作り直し v2「mochiful」（大阪・心斎橋、ネイリスト8人、観光客＋一般客）https://nail2.omise-hp-mihon.pages.dev/ （10ページ・noindex・未公開）。v1（nail.）の固定ボタン重なり指摘も、新版では固定バーをボタン・フッターに重なる位置で隠す形で対応済み。点検お願いします
+
+- 12/19 HP制作の箱：ネイル v2（mochiful）はユーザー確定（12:37「OKこれで行こう」）。エステプレミアム初版「SHIZUKU」（大阪・北浜、大人・落ち着き・高級感）https://esthe.omise-hp-mihon.pages.dev/ （10ページ・noindex・未公開）点検お願いします
