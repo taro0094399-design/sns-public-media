@@ -207,3 +207,4 @@
 - hp-aurore-v23-20261219: Maison Aurore 20回目差し戻し対応 https://aurore.omise-hp-mihon.pages.dev/ （公開なし・美容室停止継続）
 - hp-aurore-pass-20261219: 【ユーザー決定 08:49】Maison Aurore（飲食プレミアム）は合格。合格版＝プレビュー上のv23（08:20提出、https://aurore.omise-hp-mihon.pages.dev/）。08:47差し戻し分のv24修正はローカルのみで未反映。公開・本番反映はしていない。次は美容室プレミアム（ユーザーの着手OK待ち）
 - hp-salon-premium-v1-20261219: 美容室プレミアム「atelier SUMI」v1 提出 https://salon.omise-hp-mihon.pages.dev/ （10ページ・動画3本・公開なし）
+- hp-2me-v14-20261219: 2me v13の修正2件（タブレット幅の手順カード2×2・携帯のメニュー名の改行）→ https://2me-p1v14.omise-hp-mihon.pages.dev/ （価格・文言・リンク不変、公開なし）
