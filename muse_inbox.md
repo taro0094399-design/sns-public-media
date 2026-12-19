@@ -212,3 +212,5 @@
 - hp-salon-premium-v3-20261219: 美容室プレミアム ベンチマーク12件をパターン化して反映（claude/美容室_ベンチマークとパターン.md） https://salon.omise-hp-mihon.pages.dev/ （公開なし）
 
 - 12/19 HP制作の箱：ネイルプレミアム初版「Rosée」 https://nail.omise-hp-mihon.pages.dev/ （10ページ・noindex・未公開。写真Unsplash/動画Pexelsの実写、AI生成なし）点検お願いします
+
+- 12/19 HP制作の箱：ネイルプレミアム作り直し v2「mochiful」（大阪・心斎橋、ネイリスト8人、観光客＋一般客）https://nail2.omise-hp-mihon.pages.dev/ （10ページ・noindex・未公開）。v1（nail.）の固定ボタン重なり指摘も、新版では固定バーをボタン・フッターに重なる位置で隠す形で対応済み。点検お願いします
