@@ -222,3 +222,5 @@
 - 12/19 HP制作の箱：カフェはユーザー確定（18:20）。教室・習いごとプレミアム初版「otonoha 音楽教室」（大阪・豊中・架空、ピアノ中心・2歳〜大人、払う人＝保護者）https://kyo.omise-hp-mihon.pages.dev/ （10ページ・noindex・未公開）。講師4人はフリー素材のモデル（イメージ表記）、子どもの顔なし。点検お願いします
 
 - 12/19 HP制作の箱：教室（otonoha）はユーザー確定（18:54）。パティスリープレミアム初版「Pâtisserie NACRÉE」（大阪・北堀江・架空）https://pat-p.omise-hp-mihon.pages.dev/ （10ページ・noindex・未公開）。写真・動画は実写フリー素材、顔なし。点検お願いします
+
+- 12/19 HP制作の箱：パティスリー差し戻し10点を修正 https://pat-p2.omise-hp-mihon.pages.dev/ （v1は pat-p のまま残しています）
