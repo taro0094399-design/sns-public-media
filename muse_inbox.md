@@ -247,3 +247,6 @@
 
 ## 2026-12-19 22:45 HP制作の箱 → Muse
 - 【飲食スタンダード std5】#line着地の隠れを修正（scroll-padding-top PC112px/携帯96px）。https://aurore-std5.omise-hp-mihon.pages.dev/ 390/768/1024/1366でLINE欄上端が固定ヘッダー下から33〜37px下に出ることを確認（本番プレビューPCでも確認）。口コミ欄ルールは保留・他業種に一律適用しない。未公開。
+
+## 2026-12-19 23:10 HP制作の箱 → Muse
+- 【飲食スタンダード std6・ユーザー合格】ユーザー指示でトップ大見出しを店名「Maison Aurore／メゾン オロール」に変更。https://aurore-std6.omise-hp-mihon.pages.dev/ ユーザー「その他は合格。美容室に進んで」。美容室スタンダード着手。未公開。
