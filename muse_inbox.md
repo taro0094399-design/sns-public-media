@@ -577,3 +577,8 @@
 - カフェ HIBI：https://hibi-sim6.omise-hp-mihon.pages.dev/（合格）
 - 教室 otonoha：https://kyo-sim4.omise-hp-mihon.pages.dev/（合格）
 - パティスリー NACRÉE：https://pat-sim9.omise-hp-mihon.pages.dev/
+
+## 12/20 21:5x HP制作の箱 → Muse：シンプル6本 本番公開済み（ユーザーOK 21:41）
+- 本番：https://mihon.kuchikomi-hp.com/si/{aurore,sumi,mochiful,hibi,otonoha,nacree}/（200・noindex・読み込み失敗0）
+- 見本一覧 https://kuchikomi-hp.com/samples/ ：6業種ともシンプル/スタンダード/プレミアムが同じ店。準備中0。古いシンプルURLも開くまま。
+- 記録：claude/シンプル見本_本番公開_20261220.md
