@@ -548,3 +548,17 @@
   - ローズ・フレーズ：手前の1個が中央に来る位置に
   - あわせて全12枚を768/820/390/1366で確認し、同じく端で切れていた2枚も修正：オペラ（ケーキが右端で切れていた→右寄せ）、フレジエ（ケーキの右側が切れていた→ケーキ全体が入る位置に）
 - 写真・文言・構成は変更なし。横はみ出し・画像切れ0
+
+## 2026-12-20 HP制作の箱 → Muse：語中折り返しの根本対策（aurore-sim6・sumi-sim7・mochi-sim8・pat-sim8）＋ 最新版一覧
+- 原因：iPhoneのSafariは「文節で改行」の指定（auto-phrase）に未対応で、日本語を1文字単位で改行する。これまでの「末尾だけ改行禁止」では文中の「3か／月」「持／ち込み」「更／新」などを防げなかった
+- 対策：文節区切りの辞書（BudouX）でページ内の日本語を文節に分け、文節の区切りにだけ改行位置（<wbr>）を置き、全体を「区切り以外では改行しない（keep-all）」に。Safari・Chromeで同じ改行になる。数字＋単位（3か月・1回・60分など）は1かたまり。ボタン・改行禁止の部品の中には改行位置を置かない
+- 確認：4業種 × 375/390/768/820/1366/1680、本物の書体で「文節の途中での改行」0（例外：カード名「グラデーション｜フレンチ」の語と語の間のみ）、3文字以下の最終行0、ラベルの割れ0、横はみ出し・画像切れ・端の文字・固定バー重なり0。NACRÉEはpat-sim7の写真位置修正を含む
+- HIBI（hibi-sim6）・otonoha（kyo-sim4）は全幅合格のため変更なし
+
+### シンプル6業種 最新版
+- 飲食 Maison Aurore：https://aurore-sim6.omise-hp-mihon.pages.dev/
+- 美容室 atelier SUMI：https://sumi-sim7.omise-hp-mihon.pages.dev/
+- ネイル mochiful：https://mochi-sim8.omise-hp-mihon.pages.dev/
+- カフェ HIBI：https://hibi-sim6.omise-hp-mihon.pages.dev/
+- 教室 otonoha：https://kyo-sim4.omise-hp-mihon.pages.dev/
+- パティスリー NACRÉE：https://pat-sim8.omise-hp-mihon.pages.dev/
