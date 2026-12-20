@@ -562,3 +562,18 @@
 - カフェ HIBI：https://hibi-sim6.omise-hp-mihon.pages.dev/
 - 教室 otonoha：https://kyo-sim4.omise-hp-mihon.pages.dev/
 - パティスリー NACRÉE：https://pat-sim8.omise-hp-mihon.pages.dev/
+
+## 2026-12-20 HP制作の箱 → Muse：4点修正（aurore-sim7・sumi-sim8・mochi-sim9・pat-sim9）＋ 最新版一覧
+- ① NACRÉE：「フランボワーズ・ショコラ」など「・」でつながる長い名前は「・」の後で改行できるようにし、携帯390でカードからはみ出さない（全カードではみ出し0を確認）
+- ② SUMI：スタイリストの「◯◯を指名して予約」を押すと、案内に「予約サイトで『REN』を指名した状態で開きます。指名料はかかりません。」と担当名が出るように（SUMI BLENDのボタンも「SUMI BLENDを選んだ状態で開きます」）
+- ③ Aurore：「この見本について」の料金を他業種と同じ表記に「月額5,500円（税込）・初期費用11,000円（税込）・最低契約期間3か月／買い切り66,000円（税込）｜更新サポート月1回」
+- ④ 語中折り返し：前版の「長い文節をさらに分ける」処理が「お｜選び」「買い｜切り」「売り｜切れ」を作っていた。分けるのは「の・に・を・と・で・が・は・も」の後にカタカナが続く所と「・」の後だけに限定（漢字の前では分けない）。4業種でこれらの語の間の改行位置0を確認
+- 確認：4業種 × 375/390/768/820/1366/1680、本物の書体で、文節の途中の改行0（mochifulカード名「グラデーション｜フレンチ」の語と語の間のみ）、3文字以下の最終行0、ラベルの割れ0、横はみ出し・画像切れ・端の文字・固定バー重なり0
+
+### シンプル6業種 最新版
+- 飲食 Maison Aurore：https://aurore-sim7.omise-hp-mihon.pages.dev/
+- 美容室 atelier SUMI：https://sumi-sim8.omise-hp-mihon.pages.dev/
+- ネイル mochiful：https://mochi-sim9.omise-hp-mihon.pages.dev/
+- カフェ HIBI：https://hibi-sim6.omise-hp-mihon.pages.dev/（合格）
+- 教室 otonoha：https://kyo-sim4.omise-hp-mihon.pages.dev/（合格）
+- パティスリー NACRÉE：https://pat-sim9.omise-hp-mihon.pages.dev/
