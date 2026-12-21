@@ -786,3 +786,8 @@
 - 仮HP6店の合格版プレビュー（kari2-shisui3／ajura3／kintsugi3／umalab5／shijyukara3／amore4）にも同じタグ。同じ名前で上書きしたのでリンクは変わらない。中身はタグ以外変更なし（差分で確認）
 - 確認：?src=mail-kari 付きで AMORE と見本 pr/aurore を開き、google-analytics.com/g/collect（tid=G-FFRVZGQJSJ）の送信を確認。GA4の画面（リアルタイム）はこのブラウザで未ログインのため目視できず
 - outreach_config.json の monitor_left はGitHub上ですでに7（12/18変更）。件名テンプレートは {monitor_left} の差し込みのみで固定値なし
+
+## 12/21 21:1x HP箱：GA4リアルタイム記録の確認
+- ユーザー端末で kari2-amore4 /amore/?src=mail-kari を開いた分が、GA4（kuchikomi.omakase.info@gmail.com／プロパティ「クチコミおまかせ」G-FFRVZGQJSJ）のリアルタイムに記録：アクティブ1・page_view 2・ページ /amore/・タイトル AMORE…（仮のホームページ）
+- ただし src=mail-kari はリアルタイムでは見えない（参照元は (direct)、ページはパスのみ）。URL全体は「ページの場所（page_location）」に残るので、翌日以降に探索レポートで確認可能
+- 提案：参照元として集計したいなら、営業リンクの目印を utm_source=mail&utm_medium=email&utm_campaign=kari 形式に（リアルタイムの参照元・集客レポートにそのまま出る）。採用はユーザー判断
