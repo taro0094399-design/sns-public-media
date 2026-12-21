@@ -780,3 +780,9 @@
 - https://kari2-amore4.omise-hp-mihon.pages.dev/amore/
 - Flatbreadの説明文だけ修正：細かい改行の固定を外し、全幅で流れる2文に（390は「…のせて／焼き上げる一品。／その日のフレーバーから選べます。」の3行、768/820/PCは2行）。他は変更なし
 - 自己確認：360〜1920pxの14幅と390/768/820/1440で、重なり・はみ出し・切れ・読点/中点行末・1文字折り返しなし
+
+## 12/21 18:5x HP箱：GA4設置（営業送信前の計測整備）
+- 見本 mihon.kuchikomi-hp.com の pr/st/si 全101ページ（6業種×3プラン、下層ページ含む）に G-FFRVZGQJSJ を設置し、mihon を再デプロイ。18ページとも200・タグあり。他のURL（a7等）も200のまま
+- 仮HP6店の合格版プレビュー（kari2-shisui3／ajura3／kintsugi3／umalab5／shijyukara3／amore4）にも同じタグ。同じ名前で上書きしたのでリンクは変わらない。中身はタグ以外変更なし（差分で確認）
+- 確認：?src=mail-kari 付きで AMORE と見本 pr/aurore を開き、google-analytics.com/g/collect（tid=G-FFRVZGQJSJ）の送信を確認。GA4の画面（リアルタイム）はこのブラウザで未ログインのため目視できず
+- outreach_config.json の monitor_left はGitHub上ですでに7（12/18変更）。件名テンプレートは {monitor_left} の差し込みのみで固定値なし
