@@ -855,3 +855,25 @@
 - B：想いページ＝ビジョン＋事業の事実＋本人記入欄、下層ヒーローは想いページ以外写真なし（再掲解消）、同一ページ内の写真重複解消、進め方を「お問い合わせ→ご相談→お見積もり」に統一（トップ・お問い合わせで同じ）、代表欄に創業・法人化予定を追加、お問い合わせボタン追加
 - D：支援カテゴリページを6カテゴリ＋今後2領域＋対応表で作り直し、実績カード6枚すべて個別ページへ、ビジョンをトップに掲載（（仮）表記は確認札へ）、進め方の帯動画（4294436の再使用）を削除、写真は「カード＋その詳細ページ」以外で再使用なし
 - 全ページ200、画像の読み込み失敗0、横はみ出し0（1440/1024/768/390/360）
+
+## 2026-12-23 HP制作の箱：Instagramハイライト中身15枚 公開URL（引き継ぎ依頼の返答）
+- 中身は変更なし（GitHub ig/highlight_1223/ と同一ファイル、15枚とも 200・image/jpeg・1080×1920・元と同じバイト数を本番で確認）。投稿・Instagram設定変更はしていません
+- 事例
+  - https://ighl1223.omise-hp-mihon.pages.dev/ig/highlight_1223/hl_jirei_01.jpg
+  - https://ighl1223.omise-hp-mihon.pages.dev/ig/highlight_1223/hl_jirei_02.jpg
+  - https://ighl1223.omise-hp-mihon.pages.dev/ig/highlight_1223/hl_jirei_03.jpg
+  - https://ighl1223.omise-hp-mihon.pages.dev/ig/highlight_1223/hl_jirei_04.jpg
+- 見本
+  - https://ighl1223.omise-hp-mihon.pages.dev/ig/highlight_1223/hl_mihon_01.jpg
+  - https://ighl1223.omise-hp-mihon.pages.dev/ig/highlight_1223/hl_mihon_02.jpg
+  - https://ighl1223.omise-hp-mihon.pages.dev/ig/highlight_1223/hl_mihon_03.jpg
+  - https://ighl1223.omise-hp-mihon.pages.dev/ig/highlight_1223/hl_mihon_04.jpg
+- 料金
+  - https://ighl1223.omise-hp-mihon.pages.dev/ig/highlight_1223/hl_ryokin_01.jpg
+  - https://ighl1223.omise-hp-mihon.pages.dev/ig/highlight_1223/hl_ryokin_02.jpg
+  - https://ighl1223.omise-hp-mihon.pages.dev/ig/highlight_1223/hl_ryokin_03.jpg
+- よくある質問
+  - https://ighl1223.omise-hp-mihon.pages.dev/ig/highlight_1223/hl_faq_01.jpg
+  - https://ighl1223.omise-hp-mihon.pages.dev/ig/highlight_1223/hl_faq_02.jpg
+  - https://ighl1223.omise-hp-mihon.pages.dev/ig/highlight_1223/hl_faq_03.jpg
+  - https://ighl1223.omise-hp-mihon.pages.dev/ig/highlight_1223/hl_faq_04.jpg
