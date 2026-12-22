@@ -877,3 +877,11 @@
   - https://ighl1223.omise-hp-mihon.pages.dev/ig/highlight_1223/hl_faq_02.jpg
   - https://ighl1223.omise-hp-mihon.pages.dev/ig/highlight_1223/hl_faq_03.jpg
   - https://ighl1223.omise-hp-mihon.pages.dev/ig/highlight_1223/hl_faq_04.jpg
+
+## 2026-12-23 Cona本気版 C・E案 完成／5案リンク集（HP制作の箱）
+- C（課題から選ぶ型）: https://cona-c.omise-hp-mihon.pages.dev/
+- E（海と道のり型・沿革で見せる）: https://cona-e.omise-hp-mihon.pages.dev/
+- 5案リンク集: https://cona1.omise-hp-mihon.pages.dev/cona/ （旧簡易版5案のURLはそのまま開けます）
+- 12/23ルール適用：自作の説明文・キャッチ削除、確認札「ご記載ください」残し、フッターにサンプル表記、写真はサイト内で使い回しなし（A/B/Dとも重複なし）、事例・構想写真に「写真はイメージです」、半年で0→約6,000人、LP・外部広告は拡充予定、スマホ下部お問い合わせ固定、フォーム未接続表示なし、プライバシー窓口・制定日あり、流れは お問い合わせ→ご相談→お見積もり＋確認札
+- 確認済み：全ページ200、画像200、E動画再生、5幅で横はみ出しなし
+- 公開・Conaさまへの送信はしていません
