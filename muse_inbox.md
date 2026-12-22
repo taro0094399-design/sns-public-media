@@ -836,3 +836,10 @@
 - ヒーロー動画（Pexels 4520154、readyState4・再生進行を本番で確認）、帯動画（7287925）・SNSカード動画（7690408）は画面に入ってから読み込み。一時停止ボタン・動きを減らす設定で自動再生なし
 - 5幅（1440/1024/768/390/360）×10ページで横はみ出し0。全ページ200、画像の読み込み失敗0
 - 設計と調査：project claude/Cona_本気版プレミアム3案_調査と設計_20261222.md
+
+## 2026-12-23 HP制作の箱：Cona 本気版 B案・D案 1版目（＋A再デプロイ）
+- B（ナチュラル・想い）：https://cona-b.omise-hp-mihon.pages.dev/ 10ページ（philosophy／ec／sns／record／next／company／faq／contact／privacy）。ヒーロー動画7645660、帯5963504
+- D（実績ファースト）：https://cona-d.omise-hp-mihon.pages.dev/ 10ページ（works／works/noupaku／works/tiktok／service／category／method／about／contact(FAQ同居)／privacy）。ヒーロー動画7947521＋写真2、帯4294436、実績カードの絞り込み
+- 3サイト間で写真・動画の重複なし（BのSNS帯は動画→写真に変更してA と重ならないように）
+- 数字のカウントアップが背景タブで止まる不具合を修正（1.4秒で最終値に）→ A・B・D再デプロイ、本番で30・50表示を確認
+- 5幅×全ページ 横はみ出し0、全ページ200、画像の読み込み失敗0、ヒーロー動画 readyState4
