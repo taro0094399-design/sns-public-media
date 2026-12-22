@@ -796,4 +796,5 @@
 - GA4（kuchikomi.omakase.info@gmail.com／G-FFRVZGQJSJ）のレポート「ページとスクリーン」（11/24〜12/21）に、2つめの項目「ランディングページ＋クエリ文字列」を足して「mail-kari」で絞り込み → /amore/?src=mail-kari：表示6・ユーザー2・イベント12 で記録あり
 - 業種・店はパス（/amore/）、送り方は src で判別できることを確認。表示の変更は一時的なもので、レポート設定は保存していない
 - 営業メール・DMは送っていない
-- [ ] Museへ ig-profile-20261222-2205 Instagram 2026-12-22 22:05
+- [x] Museへ ig-profile-20261222-2205 Instagram 2026-12-22 22:05
+- [ ] Museへ ig-profile2-20261222-2210 Instagram 2026-12-22 22:10

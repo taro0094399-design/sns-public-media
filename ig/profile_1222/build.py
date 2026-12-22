@@ -50,8 +50,8 @@ body{{font-family:"Noto Sans CJK JP",sans-serif;background:#777}}
 #m2 .btn{{display:inline-block;margin-top:18px;background:{GOLD};color:{BK};font-size:42px;font-weight:900;padding:22px 46px;border-radius:999px}}
 /* ハイライト表紙 1080×1920、中央の円の中に収める */
 .h{{width:1080px;height:1920px;display:flex;align-items:center;justify-content:center}}
-.h .ring{{width:760px;height:760px;border-radius:50%;border:5px solid {GOLD};display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px}}
-.h svg{{width:300px;height:300px}}
+.h .ring{{width:760px;height:760px;border-radius:50%;display:flex;align-items:center;justify-content:center}}
+.h svg{{width:520px;height:520px}}
 .h p{{white-space:nowrap;font-size:96px;font-weight:900;color:{GOLD};letter-spacing:.06em}}
 /* 残り数の箱（沖田さま③の差し替え用） */
 #nb{{width:297.33px;height:192px;margin:20px;background:#E4E4E0;color:#1F2022;border-radius:16px;padding:20px 14px;text-align:center;font-family:"Noto Sans CJK JP"}}
@@ -63,7 +63,7 @@ foot=f'<div class="foot">{logo}クチコミおまかせ｜お店のホームペ�
 m1=f'''<div class="s p" id="m1"><div class="frame"></div><div class="in">
 <span class="tag">年末無料モニター</span>
 <h1 class="serif">ホームページを、<br><span class="g">完成版まで0円。</span></h1>
-<p class="lead">料金表では<span class="g">22万円</span>の「HPプレミアム」を、<br>無料で制作・公開します。</p>
+<p class="lead">料金表では<span class="g">買い切り22万円</span>の<br>「HPプレミアム」を、無料で制作・公開。</p>
 <div class="row"><div class="circ"><small>残り</small><b>7<span>店</span></b><em>先着10店</em></div>
 <p class="cond" style="flex:1">条件は、完成した<br>ホームページを制作実績として<br>ご紹介させていただくことだけ。</p></div>
 <div class="hr"></div>
@@ -74,13 +74,13 @@ ic_case='<svg viewBox="0 0 100 100" fill="none" stroke="'+GOLD+'" stroke-width="
 ic_mihon='<svg viewBox="0 0 100 100" fill="none" stroke="'+GOLD+'" stroke-width="6" stroke-linejoin="round"><rect x="8" y="14" width="84" height="72" rx="6"/><path d="M8 30h84"/><circle cx="18" cy="22" r="2" fill="'+GOLD+'"/><circle cx="27" cy="22" r="2" fill="'+GOLD+'"/><rect x="20" y="42" width="28" height="32"/><path d="M58 44h22M58 56h22M58 68h14"/></svg>'
 ic_price='<svg viewBox="0 0 100 100" fill="none" stroke="'+GOLD+'" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><circle cx="50" cy="50" r="40"/><path d="M34 28l16 22 16-22M50 50v26M36 54h28M36 66h28"/></svg>'
 ic_faq='<svg viewBox="0 0 100 100" fill="none" stroke="'+GOLD+'" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 16h72a6 6 0 0 1 6 6v44a6 6 0 0 1-6 6H44L26 88V72H14a6 6 0 0 1-6-6V22a6 6 0 0 1 6-6z"/><path d="M40 36a10 10 0 1 1 14 9c-3 1.5-4 3-4 6v2"/><circle cx="50" cy="61" r="1.5" fill="'+GOLD+'"/></svg>'
-def hl(id,ic,t): return f'<div class="s h" id="{id}"><div class="ring">{ic}<p style="font-size:{96 if len(t)<4 else 76}px">{t}</p></div></div>'
+def hl(id,ic,t): return f'<div class="s h" id="{id}"><div class="ring">{ic}</div></div>'
 m2=f'''<div class="s p" id="m2"><div class="frame"></div><div class="in">
 <span class="tag">無料・1分</span>
 <h2 class="serif">お店のGoogleマップ、<br><span class="g">何点ですか？</span></h2>
 <p class="lead">「Googleマップ運用レベル診断」。<br>8つの質問にタップで答えるだけで、<br>その場で点数とレベルが分かります。</p>
 <div class="stats"><div class="st"><small>質問</small><b>8<span>問</span></b></div><div class="st"><small>かかる時間</small><b>1<span>分</span></b></div><div class="st"><small>満点</small><b>125<span>点</span></b></div></div>
-<ul><li>12項目の結果つき</li><li>料金はかかりません</li></ul>
+<ul><li>料金はかかりません</li></ul>
 <span class="btn">診断はプロフィールのリンクから</span>
 </div>{foot}</div>'''
 html=f'<html><head><meta charset="utf-8"><style>{css}</style></head><body>{m1}{m2}{hl("h1",ic_case,"事例")}{hl("h2",ic_mihon,"見本")}{hl("h3",ic_price,"料金")}{hl("h4",ic_faq,"よくある質問")}<div id="nb"><small>残り</small><b>7店</b></div></body></html>'
