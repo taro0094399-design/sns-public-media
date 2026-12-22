@@ -89,17 +89,17 @@ slides.append(case('hl_jirei_04','4 / 4','事例 3','2meさま','c_2me.jpg','京
 # ── 見本 ──
 slides.append(S('hl_mihon_01',f'''<span class="tag">業種別の見本</span>
 <h1 class="serif">あなたの業種の<br><span class="g">見本があります</span></h1>
-<p class="lead">7つの業種ごとに、シンプル・スタンダード・プレミアムの3段階の見本を用意しています。</p>
-<div class="list"><div>カフェ</div><div>ケーキ・パティスリー</div><div>飲食店</div><div>ネイルサロン</div><div>美容室</div><div>エステサロン</div><div class="w">教室・習いごと</div></div>
+<p class="lead">6つの業種ごとに、シンプル・スタンダード・プレミアムの3段階の見本を用意しています。</p>
+<div class="list"><div>飲食</div><div>美容室</div><div>ネイル</div><div>カフェ</div><div>教室</div><div>パティスリー</div></div>
 <p class="note">※見本のお店の名前は架空です。</p>''','1 / 4'))
 def phones(items):
     return '<div class="phones">'+''.join(f'<div class="ph"><img src="{F("shots/"+k+".jpg")}"><p>{n}</p></div>' for k,n in items)+'</div>'
 slides.append(S('hl_mihon_02',f'''<span class="tag">プレミアムの見本</span>
-<h2 class="serif">お店の「看板」が<br>最初の画面で伝わる</h2>
-{phones([("cafe","カフェ"),("pat","ケーキ・パティスリー"),("aurore","飲食店"),("nail","ネイルサロン")])}''','2 / 4'))
+<h2 class="serif">見本の最初の画面は<br>こんなふうに</h2>
+{phones([("aurore","飲食"),("salon","美容室"),("nail","ネイル"),("cafe","カフェ")])}''','2 / 4'))
 slides.append(S('hl_mihon_03',f'''<span class="tag">プレミアムの見本</span>
-<h2 class="serif">予約・体験の入口も<br>迷わない位置に</h2>
-{phones([("salon","美容室"),("esthe","エステサロン"),("kyo","教室・習いごと")])}''','3 / 4'))
+<h2 class="serif">業種ごとに<br>見せ方を変えています</h2>
+{phones([("kyo","教室"),("pat","パティスリー")])}''','3 / 4'))
 slides.append(S('hl_mihon_04',f'''<span class="tag">見本を見たい方へ</span>
 <h1 class="serif">自分の業種の<br><span class="g">見本を見てみる</span></h1>
 <p class="lead">見本はプロフィールのリンクの「業種別の見本」から、いつでも見られます。</p>
