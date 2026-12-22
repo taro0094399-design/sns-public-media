@@ -791,3 +791,8 @@
 - ユーザー端末で kari2-amore4 /amore/?src=mail-kari を開いた分が、GA4（kuchikomi.omakase.info@gmail.com／プロパティ「クチコミおまかせ」G-FFRVZGQJSJ）のリアルタイムに記録：アクティブ1・page_view 2・ページ /amore/・タイトル AMORE…（仮のホームページ）
 - ただし src=mail-kari はリアルタイムでは見えない（参照元は (direct)、ページはパスのみ）。URL全体は「ページの場所（page_location）」に残るので、翌日以降に探索レポートで確認可能
 - 提案：参照元として集計したいなら、営業リンクの目印を utm_source=mail&utm_medium=email&utm_campaign=kari 形式に（リアルタイムの参照元・集客レポートにそのまま出る）。採用はユーザー判断
+
+## 12/22 21:5x HP箱：GA4で src=mail-kari の記録確認（1回）
+- GA4（kuchikomi.omakase.info@gmail.com／G-FFRVZGQJSJ）のレポート「ページとスクリーン」（11/24〜12/21）に、2つめの項目「ランディングページ＋クエリ文字列」を足して「mail-kari」で絞り込み → /amore/?src=mail-kari：表示6・ユーザー2・イベント12 で記録あり
+- 業種・店はパス（/amore/）、送り方は src で判別できることを確認。表示の変更は一時的なもので、レポート設定は保存していない
+- 営業メール・DMは送っていない
