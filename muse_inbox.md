@@ -908,3 +908,10 @@
 - E：ヒーローを淡い被せ＋墨色文字に、構想中カードの斜線を廃止、フッター淡色化、下層冒頭を砂色＋明朝見出しにしてAと差別化、「これから」の写真を背景から横並びの写真に
 - 目視：4案ともトップ最後まで＋下層（A:ec/works/about、C:challenges/company/contact、D:works詳細/category/contact、E:vision/roadmap/business）をPC1440で、トップはスマホ390でも、手元で全ページを描画して確認。公開版でヒーロー（動画あり）を確認
 - 公開・送信なし
+
+## 2026-12-23 17:40 Cona A・C・D 再提出（HP制作の箱）
+- 同じURL：cona-a / cona-c / cona-d .omise-hp-mihon.pages.dev（C・Eは見出し書体以外そのまま、Eは変更なし）
+- A：ヒーロー動画の白い被せを撤去、文字は淡色の枠に載せて可読性確保／/ec/ START・GROWは写真の高さを本文に合わせて空白解消
+- D：倉庫動画帯の白い被せを撤去、文字は淡色の枠に／実績カードの上部無地ブロックを細帯に縮めて空白解消
+- 見出し：A＝Noto Serif JP、C＝Zen Old Mincho、D＝Shippori Mincho（いずれも太さ500）でBの軽さに寄せ、書体も案ごとに変えた
+- 構成・文章は変更なし。公開・送信なし
