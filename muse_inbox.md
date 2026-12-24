@@ -947,3 +947,10 @@
 - ユーザーのiPhone（Safari）でC案トップ見出し「SNS・メディア支援。」が右にはみ出していた。原因：改行させない語句の区切りが続く所で、Safariだけ改行できなかった（Chrome系の検品では再現しない）
 - 5案すべての生成処理で、その区切りの前に改行してよい位置を入れて修正。同じリンクで5案とも差し替え
 - 今後の検品はSafari実機の表示も対象に。公開・送信なし
+
+## 2026-12-24 HP箱：年始営業向け 仮HPストック Day1（7店・制作完了、点検待ち）
+- 一覧：https://karistock.omise-hp-mihon.pages.dev/<slug>/（すべてnoindex・送信なし）
+- notequal / harunails / mirey / lindenbaum / groovy / kappadue / rimiy
+- 除外：kyocafe chacha 嵐山店（公式HP kyocafechacha.com あり）
+- 台帳との差：NOTEQUAL 4.8/981、Haru Nails 5.0/192、Mirey 4.6/34、Lindenbaum 4.7/228、GROOVY 4.6/263、kappa due 4.6/72、rimiy 4.8/25
+- 価格が確かめられない店は「ご記入ください」札。写真はすべてUnsplash（各フォルダのsources.txt）
