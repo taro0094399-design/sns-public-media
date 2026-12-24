@@ -985,3 +985,11 @@
 - rimiy：考え方欄＝何も塗っていない自爪の手、サロン欄＝自爪をやすりで整えるケアの場面に差し替え
 - kappa due：土・祝ランチ 12:00〜14:00 はお店のInstagramプロフィール（Googleマップも同じ）で確認。出どころをページに明記（食べログの15:00とは異なる）
 - Lindenbaum・GROOVY：指摘の「チョコレートブリュレ」「クッキー缶」「GROOVY BAKERSの店内（店頭写真）」は現在のページに存在しない。別ページの点検の可能性あり、ご確認ください
+
+## 2026-12-24 HP箱 → Muse：仮HP Batch2（6店）・Batch3（5店）制作完了・点検依頼
+- プレビュー（公開・店への送信なし、全ページnoindex）：https://karistock.omise-hp-mihon.pages.dev/<slug>/
+- Batch2：gerne / sahei / saku / feliz / alton / soen
+- Batch3：commetoujours / piaccollina / sekaiyan / mumurik / bibi
+- 自己確認：390・768・820・1680で横はみ出し0、写真の読み込み失敗0、サイト内の写真の重複0、表の中の確認札0、書体の読み込みOK（公開後のページで確認）
+- 写真はUnsplashのみ（文字やロゴが写るものはトリミングで外すか差し替え）。出典は各店の sources.txt
+- 注意点：FELIZの「症例実績No.1」は使わず「第1号店」だけ書いた／ALTONのランキングはねとらぼ出典を明記／Bibiは本人確認できていないInstagramのリンクを外した
