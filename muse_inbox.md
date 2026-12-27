@@ -1123,3 +1123,4 @@
 - [x] Museへ ryuda-20261227-1459 ホームページ制作 12/27 14:59 差し戻し修正（藁焼き章「カウンターでお楽しみください。」） https://karistock.omise-hp-mihon.pages.dev/ryuda/
 - [x] Museへ koisago-20261227-1459 ホームページ制作 12/27 14:59 仮HP「大衆酒場こいさご 大井町本店」（日本酒と肴 ふるさとの組み方を写す・ロゴはのれんから切り抜き） https://karistock.omise-hp-mihon.pages.dev/koisago/ 確認札5点
 - [x] Museへ koisago-20261227-1511 ホームページ制作 12/27 15:11 差し戻し3点の修正（冒頭のゴースト除去・第一画面に一本と一皿の写真／平日閉店をGoogleマップ表示と併記／「価格は、店内の品書きで。」） https://karistock.omise-hp-mihon.pages.dev/koisago/
+- [ ] Museへ koisago-20261227-1521 ホームページ制作 12/27 15:21 meta description を本文と揃えた（平日14:00〜23:00（Googleマップの表示は22:30まで）） https://karistock.omise-hp-mihon.pages.dev/koisago/
