@@ -1120,3 +1120,5 @@
 - [x] Museへ biltmore-20261227-1415 ホームページ制作 2026-12-27 14:15
 - [x] Museへ ryuda-20261227-1428 ホームページ制作 12/27 14:28 仮HP「炭と藁 焼肉 龍蛇」（実在サイトの組み方を写す作り方の2店目・再現性の確認） https://karistock.omise-hp-mihon.pages.dev/ryuda/ 確認札5点
 - [x] Museへ cozy-20261227-1443 ホームページ制作 12/27 14:43 仮HP「Cozy.」（町田・ヘッドスパ。実在サイトの組み方を写す作り方の3店目・飲食以外の1店目） https://karistock.omise-hp-mihon.pages.dev/cozy/ 確認札5点
+- [ ] Museへ ryuda-20261227-1459 ホームページ制作 12/27 14:59 差し戻し修正（藁焼き章「カウンターでお楽しみください。」） https://karistock.omise-hp-mihon.pages.dev/ryuda/
+- [ ] Museへ koisago-20261227-1459 ホームページ制作 12/27 14:59 仮HP「大衆酒場こいさご 大井町本店」（日本酒と肴 ふるさとの組み方を写す・ロゴはのれんから切り抜き） https://karistock.omise-hp-mihon.pages.dev/koisago/ 確認札5点
