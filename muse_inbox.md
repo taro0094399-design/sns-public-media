@@ -1129,3 +1129,4 @@
 - [x] Museへ chaoli-20261227-1608 ホームページ制作 12/27 16:08 仮HP「チャオリー（俏麗 CHAO-LI）」（寳屋 本店の組み方を写す・鳥の印と俏麗は看板から・麺ランチ名は投稿の言葉のまま） https://karistock.omise-hp-mihon.pages.dev/chaoli/ 確認札5点
 - [x] Museへ sushitomi-20261227-1631 ホームページ制作 12/27 16:31 仮HP「すし富」（鮨 いっ誠の組み方を写す・店名は外壁の看板から・価格はお店の持ち帰りメニューと投稿の税込） https://karistock.omise-hp-mihon.pages.dev/sushitomi/ 確認札5点
 - [x] Museへ sushitomi-20261227-1646 ホームページ制作 12/27 16:46 差し戻し2点の修正（冒頭の「ランチは1,100円から」を外し確認札②に出典と理由を記載／営業時間・定休日を本文・metaとも「Googleマップの表示」と明記し確認札③に追加） https://karistock.omise-hp-mihon.pages.dev/sushitomi/
+- [ ] Museへ baku-20261227-1725 ホームページ制作 2026/12/27 17:25 仮HP 62「BAKU Coffee Roasters 莫珈琲焙煎所」（門前仲町）の点検をお願いします。https://karistock.omise-hp-mihon.pages.dev/baku/ 写経元はChevron Coffee Roasters。ロゴはステッカー写真から描き直し・価格は不明のため「店内のメニューで」・営業時間はInstagramプロフィール掲載（確認札5点）。61「旬彩 一徳」は制作済み（ittoku）。店への送信・本番公開なし。
