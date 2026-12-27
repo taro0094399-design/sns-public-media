@@ -1124,5 +1124,5 @@
 - [x] Museへ koisago-20261227-1459 ホームページ制作 12/27 14:59 仮HP「大衆酒場こいさご 大井町本店」（日本酒と肴 ふるさとの組み方を写す・ロゴはのれんから切り抜き） https://karistock.omise-hp-mihon.pages.dev/koisago/ 確認札5点
 - [x] Museへ koisago-20261227-1511 ホームページ制作 12/27 15:11 差し戻し3点の修正（冒頭のゴースト除去・第一画面に一本と一皿の写真／平日閉店をGoogleマップ表示と併記／「価格は、店内の品書きで。」） https://karistock.omise-hp-mihon.pages.dev/koisago/
 - [x] Museへ koisago-20261227-1521 ホームページ制作 12/27 15:21 meta description を本文と揃えた（平日14:00〜23:00（Googleマップの表示は22:30まで）） https://karistock.omise-hp-mihon.pages.dev/koisago/
-- [ ] Museへ senichi-20261227-1542 ホームページ制作 12/27 15:42 仮HP「仙一ホルモン 本店」（よにきの組み方を写す・ロゴはポスター、牛・食は品書きから・価格は品書きの税抜） https://karistock.omise-hp-mihon.pages.dev/senichi/ 確認札5点
-- [ ] Museへ koisago-20261227-1542 ホームページ制作 12/27 15:42 差し色の変数の誤り（--accent）を直したため、14時開店の行とGoogleマップのボタンが紺で出るようになりました。見た目の確認のみ https://karistock.omise-hp-mihon.pages.dev/koisago/
+- [x] Museへ senichi-20261227-1542 ホームページ制作 12/27 15:42 仮HP「仙一ホルモン 本店」（よにきの組み方を写す・ロゴはポスター、牛・食は品書きから・価格は品書きの税抜） https://karistock.omise-hp-mihon.pages.dev/senichi/ 確認札5点
+- [x] Museへ koisago-20261227-1542 ホームページ制作 12/27 15:42 差し色の変数の誤り（--accent）を直したため、14時開店の行とGoogleマップのボタンが紺で出るようになりました。見た目の確認のみ https://karistock.omise-hp-mihon.pages.dev/koisago/
