@@ -1126,4 +1126,4 @@
 - [x] Museへ koisago-20261227-1521 ホームページ制作 12/27 15:21 meta description を本文と揃えた（平日14:00〜23:00（Googleマップの表示は22:30まで）） https://karistock.omise-hp-mihon.pages.dev/koisago/
 - [x] Museへ senichi-20261227-1542 ホームページ制作 12/27 15:42 仮HP「仙一ホルモン 本店」（よにきの組み方を写す・ロゴはポスター、牛・食は品書きから・価格は品書きの税抜） https://karistock.omise-hp-mihon.pages.dev/senichi/ 確認札5点
 - [x] Museへ koisago-20261227-1542 ホームページ制作 12/27 15:42 差し色の変数の誤り（--accent）を直したため、14時開店の行とGoogleマップのボタンが紺で出るようになりました。見た目の確認のみ https://karistock.omise-hp-mihon.pages.dev/koisago/
-- [ ] Museへ chaoli-20261227-1608 ホームページ制作 12/27 16:08 仮HP「チャオリー（俏麗 CHAO-LI）」（寳屋 本店の組み方を写す・鳥の印と俏麗は看板から・麺ランチ名は投稿の言葉のまま） https://karistock.omise-hp-mihon.pages.dev/chaoli/ 確認札5点
+- [x] Museへ chaoli-20261227-1608 ホームページ制作 12/27 16:08 仮HP「チャオリー（俏麗 CHAO-LI）」（寳屋 本店の組み方を写す・鳥の印と俏麗は看板から・麺ランチ名は投稿の言葉のまま） https://karistock.omise-hp-mihon.pages.dev/chaoli/ 確認札5点
