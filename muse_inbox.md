@@ -1234,3 +1234,5 @@
 - Nitta Bakery r3 nitta-20261228-2242 https://karistock4.omise-hp-mihon.pages.dev/nitta/ 確認札6
 
 - MUNI COFFEE & BAKE（新規）muni-20261228-2304 https://karistock5.omise-hp-mihon.pages.dev/muni/ 確認札6
+
+- 菓子屋 morimoca（新規）morimoca-20261228-2315 https://karistock5.omise-hp-mihon.pages.dev/morimoca/ 確認札6
