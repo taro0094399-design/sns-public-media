@@ -1238,3 +1238,9 @@
 - 菓子屋 morimoca（新規）morimoca-20261228-2315 https://karistock5.omise-hp-mihon.pages.dev/morimoca/ 確認札6
 
 - 宇治茶漬け とと兎（新規）tototo-20261228-2326 https://karistock5.omise-hp-mihon.pages.dev/tototo/ 確認札6
+- 宇治茶漬け とと兎（差し戻し修正）tototo-20261228-2350 https://karistock5.omise-hp-mihon.pages.dev/tototo/ 確認札6（①写真拡大：お品書き7枚・お席4枚すべて実クリックで開く／品名クリックでも開く ②確認札③から本文にない抹茶セットを外し「お品書きのお茶漬けの価格」に統一）
+- Meのおかし家さん（新規）me-20261228-2358 https://karistock5.omise-hp-mihon.pages.dev/me/ 確認札6（公式HP・通販・閉店表示なし。電話はGoogleマップのみの番号→確認札②。季節のタルトは名前を付けず写真のみ、ホールタルト予約・パイ・焼き菓子は投稿の記載どおり、価格なし）
+- W. ICE CREAM FACTORY（新規）wice-20261229-0012 https://karistock5.omise-hp-mihon.pages.dev/wice/ 確認札6（公式HP・閉店表示なし。配送は店頭受付で通販サイトなし→確認札④。期間ごとの味の名前・価格は載せず。電話・住所はInstagramとGoogleマップで一致）
+- 山cafe（新規）yamacafe-20261229-0022 https://karistock5.omise-hp-mihon.pages.dev/yamacafe/ 確認札6（公式HP・通販・閉店表示なし。いつもあるBランチのオムライスを軸に、替わるランチは名前なし。予約は電話のみのきまりをプロフィールどおり。価格なし）
+- 旬肴 料理人 裕（新規）yuu-20261229-0031 https://karistock5.omise-hp-mihon.pages.dev/yuu/ 確認札6（公式HP・通販・閉店表示なし。季節の品は名前なし、日本酒約15種・利き酒は投稿どおり、営業時間はプロフィール優先で古い投稿との差は確認札①。酒ラベルの写る写真は不使用。価格なし）
+- W. ICE CREAM FACTORY（修正・正本の試運転）wice-20261229-0200 https://karistock5.omise-hp-mihon.pages.dev/wice/ 確認札8（公式HP・通販・閉業なし。運営はNPO法人さんえすで法人サイトに事業所紹介あり＝店のサイトではないので作成。手本 Salt & Straw・Van Leeuwen。電話は出典が食い違うので不掲載。並べた画像 karistock/refs/wice_cmp.jpg、本質は stock/briefs/wice_design.md。別の目の予想は6点：写真の質の限界を見てほしい）
