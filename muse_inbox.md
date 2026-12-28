@@ -1236,3 +1236,5 @@
 - MUNI COFFEE & BAKE（新規）muni-20261228-2304 https://karistock5.omise-hp-mihon.pages.dev/muni/ 確認札6
 
 - 菓子屋 morimoca（新規）morimoca-20261228-2315 https://karistock5.omise-hp-mihon.pages.dev/morimoca/ 確認札6
+
+- 宇治茶漬け とと兎（新規）tototo-20261228-2326 https://karistock5.omise-hp-mihon.pages.dev/tototo/ 確認札6
