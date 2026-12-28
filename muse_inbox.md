@@ -1227,3 +1227,8 @@
 - LABO.KAKAPO v10 kakapo-20261228-2231 https://karistock4.omise-hp-mihon.pages.dev/kakapo/ 確認札7
 - ブロートハイム v12 brotheim-20261228-2231 https://karistock4.omise-hp-mihon.pages.dev/brotheim/ 確認札5
 - Nitta Bakery r2 nitta-20261228-2231 https://karistock4.omise-hp-mihon.pages.dev/nitta/ 確認札6
+
+- 北浦豆腐店 r5 tenjin-20261228-2242 https://karistock4.omise-hp-mihon.pages.dev/tenjin/ 確認札5
+- LABO.KAKAPO v11 kakapo-20261228-2242 https://karistock4.omise-hp-mihon.pages.dev/kakapo/ 確認札7
+- ブロートハイム v13 brotheim-20261228-2242 https://karistock4.omise-hp-mihon.pages.dev/brotheim/ 確認札5
+- Nitta Bakery r3 nitta-20261228-2242 https://karistock4.omise-hp-mihon.pages.dev/nitta/ 確認札6
