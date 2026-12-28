@@ -1,0 +1,44 @@
+{
+ "name": "ピパーチキッチン",
+ "area": "那覇市",
+ "address": "沖縄県那覇市西2-6-16",
+ "phone": "098-988-4743",
+ "rating": 4.7,
+ "reviews": 1123,
+ "maps_url": "https://maps.google.com/?cid=6610577347250153720&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+ "seg": "c1",
+ "hours": [
+  "ランチ 11:00〜15:30（L.O. 15:00）",
+  "ディナー 17:30〜21:30（L.O. 21:00）"
+ ],
+ "text": {
+  "lead": "那覇・西のちいさなレストラン。",
+  "sub": "木のテーブルで、器と季節の料理をゆっくり。",
+  "holiday": "営業予定はInstagramでお知らせ",
+  "p1t": "ランチとディナー",
+  "p1d": "昼は11時から、夜は17時半から。どちらの時間も、同じお店の味をどうぞ。",
+  "p2t": "毎月の営業予定",
+  "p2d": "今月・今週の営業日はInstagramでお知らせしています。ホームページにも同じ予定を載せられます。",
+  "p3t": "ご予約・駐車場",
+  "p3d": "ご予約の方法と駐車場のご案内を、ここにまとめて載せます（内容はお伺いして書きます）。",
+  "booklabel": "電話する"
+ },
+ "links": {},
+ "photos": {
+  "hero": "/img/s/01dc031f82/f2.jpg",
+  "m1": "/img/s/01dc031f82/f1.jpg",
+  "m2": "/img/s/01dc031f82/f2.jpg",
+  "m3": "/img/s/01dc031f82/f3.jpg",
+  "m4": "/img/s/01dc031f82/t1.jpg",
+  "s1": "/img/s/01dc031f82/in1.jpg",
+  "s2": "/img/s/01dc031f82/ex1.jpg",
+  "s3": "/img/s/01dc031f82/p1.jpg",
+  "g1": "/img/s/01dc031f82/f1.jpg",
+  "g2": "/img/s/01dc031f82/w1.jpg",
+  "g3": "/img/s/01dc031f82/p1.jpg",
+  "g4": "/img/s/01dc031f82/t1.jpg",
+  "g5": "/img/s/01dc031f82/f3.jpg"
+ },
+ "src": "dm-20261209",
+ "ig": "piparchikitchen_info"
+}

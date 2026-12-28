@@ -1,0 +1,45 @@
+{
+ "name": "NOTEQUAL COFFEE ROASTERS",
+ "area": "大阪・本町",
+ "address": "大阪府大阪市中央区久太郎町2丁目5-18 1階",
+ "phone": "090-6557-4006",
+ "rating": 4.8,
+ "reviews": 973,
+ "maps_url": "https://maps.google.com/?cid=10950579997007189823&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+ "seg": "c1",
+ "hours": [
+  "営業時間はお伺いして書きます"
+ ],
+ "text": {
+  "lead": "スペシャルティブレンドコーヒー専門店。",
+  "sub": "大阪・本町のコーヒー焙煎所から。",
+  "holiday": "お伺いして書きます",
+  "p1t": "ブレンドの専門店",
+  "p1d": "スペシャルティコーヒーのブレンドを専門に、自分たちで焙煎しています。",
+  "p2t": "豆の販売・卸",
+  "p2d": "コーヒー豆はお店と通信販売で。卸は500gからご相談いただけます。",
+  "p3t": "ギフトとレッスン",
+  "p3d": "贈りもののセットや、コーヒーのレッスンも。香港・台湾への出店も行っています。",
+  "booklabel": "通信販売を見る"
+ },
+ "links": {
+  "book": "https://notequalcoffee.stores.jp/"
+ },
+ "photos": {
+  "hero": "/img/s/d5ef605f0c/in1.jpg",
+  "m1": "/img/s/d5ef605f0c/f1.jpg",
+  "m2": "/img/s/d5ef605f0c/f2.jpg",
+  "m3": "/img/s/d5ef605f0c/p1.jpg",
+  "m4": "/img/s/d5ef605f0c/b1.jpg",
+  "s1": "/img/s/d5ef605f0c/in2.jpg",
+  "s2": "/img/s/d5ef605f0c/p2.jpg",
+  "s3": "/img/s/d5ef605f0c/f3.jpg",
+  "g1": "/img/s/d5ef605f0c/f1.jpg",
+  "g2": "/img/s/d5ef605f0c/p1.jpg",
+  "g3": "/img/s/d5ef605f0c/b1.jpg",
+  "g4": "/img/s/d5ef605f0c/f2.jpg",
+  "g5": "/img/s/d5ef605f0c/w1.jpg"
+ },
+ "src": "dm-20261209",
+ "ig": "notequalcoffee"
+}

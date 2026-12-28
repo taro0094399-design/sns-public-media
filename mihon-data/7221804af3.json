@@ -1,0 +1,43 @@
+{
+ "name": "萩原珈琲店 元町サントス",
+ "area": "神戸・元町",
+ "address": "兵庫県神戸市中央区元町通2丁目3-12",
+ "phone": "078-331-1079",
+ "rating": 4.0,
+ "reviews": 887,
+ "maps_url": "https://maps.google.com/?cid=4440792682689759358&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+ "seg": "c1",
+ "hours": [
+  "8:00〜19:00（L.O. 18:30）"
+ ],
+ "text": {
+  "lead": "萩原珈琲の直営店。",
+  "sub": "神戸・元町で、炭火焙煎のコーヒーとホットケーキを。",
+  "holiday": "年中無休（年末年始を除く）",
+  "p1t": "萩原珈琲の直営店",
+  "p1d": "神戸の萩原珈琲が営む喫茶店です。",
+  "p2t": "朝8時から",
+  "p2d": "モーニングの時間から、夕方まで。年中無休（年末年始を除く）。",
+  "p3t": "ホットケーキとデザート",
+  "p3d": "ふっくら焼いたホットケーキや、季節のデザートも（メニューはお伺いして書きます）。",
+  "booklabel": "電話する"
+ },
+ "links": {},
+ "photos": {
+  "hero": "/img/s/7221804af3/f2.jpg",
+  "m1": "/img/s/7221804af3/f1.jpg",
+  "m2": "/img/s/7221804af3/f3.jpg",
+  "m3": "/img/s/7221804af3/f4.jpg",
+  "m4": "/img/s/7221804af3/d1.jpg",
+  "s1": "/img/s/7221804af3/ex1.jpg",
+  "s2": "/img/s/7221804af3/f7.jpg",
+  "s3": "/img/s/7221804af3/f4.jpg",
+  "g1": "/img/s/7221804af3/f1.jpg",
+  "g2": "/img/s/7221804af3/d1.jpg",
+  "g3": "/img/s/7221804af3/f3.jpg",
+  "g4": "/img/s/7221804af3/f4.jpg",
+  "g5": "/img/s/7221804af3/f7.jpg"
+ },
+ "src": "dm-20261209",
+ "ig": "motomati_sant0s"
+}

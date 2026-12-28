@@ -1,0 +1,47 @@
+{
+ "name": "kyocafe chacha 嵐山店",
+ "area": "京都・嵐山",
+ "address": "京都府京都市西京区嵐山上海道町48",
+ "phone": "075-863-5885",
+ "rating": 4.6,
+ "reviews": 896,
+ "maps_url": "https://maps.google.com/?cid=648245803406641647&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+ "seg": "c1",
+ "hours": [
+  "モーニング 8:00〜11:00",
+  "カフェ 8:00〜16:00",
+  "ランチ 11:00〜16:00"
+ ],
+ "text": {
+  "lead": "嵐山のワッフル専門店。",
+  "sub": "朝8時から、焼きたてのワッフルと京都の朝ごはんを。",
+  "holiday": "お伺いして書きます",
+  "p1t": "ワッフル専門店",
+  "p1d": "抹茶やチョコレートなど、いろいろな味のワッフルを焼いています。",
+  "p2t": "朝8時からモーニング",
+  "p2d": "嵐山の散策の前に。モーニングは8時から11時まで。",
+  "p3t": "テイクアウト・キッズスペース",
+  "p3d": "持ち帰りもできます。お子さま連れでも過ごしやすいキッズスペースがあります。",
+  "booklabel": "ネットで予約する"
+ },
+ "links": {
+  "book": "https://www.tablecheck.com/shops/kyocafechacha-arashiyama/reserve"
+ },
+ "photos": {
+  "hero": "/img/s/ce49d77883/f1.jpg",
+  "m1": "/img/s/ce49d77883/f3.jpg",
+  "m2": "/img/s/ce49d77883/f2.jpg",
+  "m3": "/img/s/ce49d77883/f4.jpg",
+  "m4": "/img/s/ce49d77883/f7.jpg",
+  "s1": "/img/s/ce49d77883/f5.jpg",
+  "s2": "/img/s/ce49d77883/in1.jpg",
+  "s3": "/img/s/ce49d77883/f6.jpg",
+  "g1": "/img/s/ce49d77883/f8.jpg",
+  "g2": "/img/s/ce49d77883/m1.jpg",
+  "g3": "/img/s/ce49d77883/p1.jpg",
+  "g4": "/img/s/ce49d77883/f6.jpg",
+  "g5": "/img/s/ce49d77883/f2.jpg"
+ },
+ "src": "dm-20261209",
+ "ig": "kyocafechacha_arashiyama"
+}

@@ -1,0 +1,47 @@
+{
+ "name": "nail salon 華",
+ "area": "八王子・山田町",
+ "address": "東京都八王子市山田町1694-3 コーポ大塚1F",
+ "phone": "070-9237-5220",
+ "rating": 5.0,
+ "reviews": 40,
+ "maps_url": "https://maps.google.com/?cid=9872973927479094960&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+ "seg": "n1",
+ "hours": [
+  "9:00〜18:00"
+ ],
+ "text": {
+  "lead": "八王子・山田町のネイルサロン。",
+  "sub": "駐車場あり。八王子駅から徒歩1分の場所でも営業しています。",
+  "holiday": "日曜日",
+  "p1t": "駐車場あり",
+  "p1d": "お車でもお越しいただけます。",
+  "p2t": "ご新規様10%",
+  "p2d": "初めての方は10%（くわしい条件はお伺いして書きます）。",
+  "p3t": "LINEでご予約",
+  "p3d": "ご予約はLINE（ID：@sje7647l）から。",
+  "booklabel": "LINEで予約する"
+ },
+ "links": {
+  "book": "https://line.me/R/ti/p/@sje7647l"
+ },
+ "photos": {
+  "hero": "/img/s/f3ab5dbf30/n1.jpg",
+  "hero2": "/img/s/f3ab5dbf30/n8.jpg",
+  "g1": "/img/s/f3ab5dbf30/n1.jpg",
+  "g2": "/img/s/f3ab5dbf30/n2.jpg",
+  "g3": "/img/s/f3ab5dbf30/n3.jpg",
+  "g4": "/img/s/f3ab5dbf30/n4.jpg",
+  "g5": "/img/s/f3ab5dbf30/n5.jpg",
+  "g6": "/img/s/f3ab5dbf30/n6.jpg",
+  "g7": "/img/s/f3ab5dbf30/n7.jpg",
+  "g8": "/img/s/f3ab5dbf30/n8.jpg",
+  "g9": "/img/s/f3ab5dbf30/n9.jpg",
+  "g10": "/img/s/f3ab5dbf30/n10.jpg",
+  "g11": "/img/s/f3ab5dbf30/n11.jpg",
+  "g12": "/img/s/f3ab5dbf30/n12.jpg",
+  "salon": "/img/s/f3ab5dbf30/in1.jpg"
+ },
+ "src": "dm-20261209",
+ "ig": "nail_salon__hana"
+}

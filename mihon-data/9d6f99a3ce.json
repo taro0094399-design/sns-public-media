@@ -1,0 +1,47 @@
+{
+ "name": "Lil nakano",
+ "area": "中野・新井薬師前",
+ "address": "東京都中野区新井1丁目23-20 プリンセスパレス 201",
+ "phone": "03-6795-0888",
+ "rating": 4.5,
+ "reviews": 38,
+ "maps_url": "https://maps.google.com/?cid=4188873654436962861&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+ "seg": "n1",
+ "hours": [
+  "営業時間はお伺いして書きます"
+ ],
+ "text": {
+  "lead": "地域密着の、小さなネイルサロン。",
+  "sub": "薬師あいロード商店街。初めてでも安心してどうぞ。",
+  "holiday": "お伺いして書きます",
+  "p1t": "初めてでも安心",
+  "p1d": "地域密着型の小規模サロン。はじめての方もゆっくりご相談ください。",
+  "p2t": "手話対応できます",
+  "p2d": "手話でのご案内ができます。",
+  "p3t": "キッズ・メンズ・持ち込み",
+  "p3d": "お子さまや男性のネイル、デザインの持ち込みもご相談ください。",
+  "booklabel": "LINEで予約する"
+ },
+ "links": {
+  "book": "https://lin.ee/oe9XoX3"
+ },
+ "photos": {
+  "hero": "/img/s/9d6f99a3ce/n3.jpg",
+  "hero2": "/img/s/9d6f99a3ce/n9.jpg",
+  "g1": "/img/s/9d6f99a3ce/n1.jpg",
+  "g2": "/img/s/9d6f99a3ce/n2.jpg",
+  "g3": "/img/s/9d6f99a3ce/n3.jpg",
+  "g4": "/img/s/9d6f99a3ce/n4.jpg",
+  "g5": "/img/s/9d6f99a3ce/n5.jpg",
+  "g6": "/img/s/9d6f99a3ce/n6.jpg",
+  "g7": "/img/s/9d6f99a3ce/n7.jpg",
+  "g8": "/img/s/9d6f99a3ce/n8.jpg",
+  "g9": "/img/s/9d6f99a3ce/n9.jpg",
+  "g10": "/img/s/9d6f99a3ce/n10.jpg",
+  "g11": "/img/s/9d6f99a3ce/n11.jpg",
+  "g12": "/img/s/9d6f99a3ce/n12.jpg",
+  "salon": "/img/s/9d6f99a3ce/st1.jpg"
+ },
+ "src": "dm-20261209",
+ "ig": "lilnakano_nail"
+}

@@ -1,0 +1,43 @@
+{
+ "name": "カキノキテラス",
+ "area": "八王子・田町",
+ "address": "東京都八王子市田町5-1",
+ "phone": "042-634-8186",
+ "rating": 4.2,
+ "reviews": 781,
+ "maps_url": "https://maps.google.com/?cid=2959941277484542736&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+ "seg": "c1",
+ "hours": [
+  "営業時間はお伺いして書きます"
+ ],
+ "text": {
+  "lead": "古民家カフェ。",
+  "sub": "欧風カレーとスイーツ、お庭の柿の木。",
+  "holiday": "お伺いして書きます",
+  "p1t": "数百年の古民家",
+  "p1d": "八王子・田町の古民家で、お庭の柿の木を眺めながら。",
+  "p2t": "欧風カレーとスイーツ",
+  "p2d": "欧風カレーに手作りのお惣菜、プリンやかき氷などのスイーツも。",
+  "p3t": "テラス席はペットOK",
+  "p3d": "テラス席はわんちゃん・ねこちゃんもご一緒に（リードをお願いします）。",
+  "booklabel": "電話する"
+ },
+ "links": {},
+ "photos": {
+  "hero": "/img/s/441e083a11/f1.jpg",
+  "m1": "/img/s/441e083a11/f4.jpg",
+  "m2": "/img/s/441e083a11/f3.jpg",
+  "m3": "/img/s/441e083a11/f2.jpg",
+  "m4": "/img/s/441e083a11/f5.jpg",
+  "s1": "/img/s/441e083a11/ter1.jpg",
+  "s2": "/img/s/441e083a11/f6.jpg",
+  "s3": "/img/s/441e083a11/lg1.jpg",
+  "g1": "/img/s/441e083a11/f2.jpg",
+  "g2": "/img/s/441e083a11/f3.jpg",
+  "g3": "/img/s/441e083a11/f5.jpg",
+  "g4": "/img/s/441e083a11/ter1.jpg",
+  "g5": "/img/s/441e083a11/f4.jpg"
+ },
+ "src": "dm-20261209",
+ "ig": "kakinokiterasu"
+}

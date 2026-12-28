@@ -1,0 +1,43 @@
+{
+ "name": "まちのパーラー",
+ "area": "練馬・小竹町",
+ "address": "東京都練馬区小竹町2-40-4",
+ "phone": "03-6312-1333",
+ "rating": 4.1,
+ "reviews": 931,
+ "maps_url": "https://maps.google.com/?cid=1928447176575804702&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+ "seg": "c1",
+ "hours": [
+  "8:30〜22:00"
+ ],
+ "text": {
+  "lead": "パンと、まちの食卓。",
+  "sub": "朝のトーストから夜のごはんまで。",
+  "holiday": "火曜日",
+  "p1t": "朝8時半から夜22時まで",
+  "p1d": "モーニングのトーストから、ランチ、ディナーまで。",
+  "p2t": "パンを主役に",
+  "p2d": "お店で焼いたパンのサンドイッチやトースト、季節のタルトを。",
+  "p3t": "夜はディナーも",
+  "p3d": "夜のメニューもあります（内容はお伺いして書きます）。",
+  "booklabel": "電話する"
+ },
+ "links": {},
+ "photos": {
+  "hero": "/img/s/82ae2482e2/f1.jpg",
+  "m1": "/img/s/82ae2482e2/f5.jpg",
+  "m2": "/img/s/82ae2482e2/f4.jpg",
+  "m3": "/img/s/82ae2482e2/f6.jpg",
+  "m4": "/img/s/82ae2482e2/f7.jpg",
+  "s1": "/img/s/82ae2482e2/f2.jpg",
+  "s2": "/img/s/82ae2482e2/f3.jpg",
+  "s3": "/img/s/82ae2482e2/f10.jpg",
+  "g1": "/img/s/82ae2482e2/f8.jpg",
+  "g2": "/img/s/82ae2482e2/f9.jpg",
+  "g3": "/img/s/82ae2482e2/d1.jpg",
+  "g4": "/img/s/82ae2482e2/in1.jpg",
+  "g5": "/img/s/82ae2482e2/f2.jpg"
+ },
+ "src": "dm-20261209",
+ "ig": "machino_parlour"
+}

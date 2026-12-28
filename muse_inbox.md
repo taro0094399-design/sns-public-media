@@ -1244,3 +1244,4 @@
 - 山cafe（新規）yamacafe-20261229-0022 https://karistock5.omise-hp-mihon.pages.dev/yamacafe/ 確認札6（公式HP・通販・閉店表示なし。いつもあるBランチのオムライスを軸に、替わるランチは名前なし。予約は電話のみのきまりをプロフィールどおり。価格なし）
 - 旬肴 料理人 裕（新規）yuu-20261229-0031 https://karistock5.omise-hp-mihon.pages.dev/yuu/ 確認札6（公式HP・通販・閉店表示なし。季節の品は名前なし、日本酒約15種・利き酒は投稿どおり、営業時間はプロフィール優先で古い投稿との差は確認札①。酒ラベルの写る写真は不使用。価格なし）
 - W. ICE CREAM FACTORY（修正・正本の試運転）wice-20261229-0200 https://karistock5.omise-hp-mihon.pages.dev/wice/ 確認札8（公式HP・通販・閉業なし。運営はNPO法人さんえすで法人サイトに事業所紹介あり＝店のサイトではないので作成。手本 Salt & Straw・Van Leeuwen。電話は出典が食い違うので不掲載。並べた画像 karistock/refs/wice_cmp.jpg、本質は stock/briefs/wice_design.md。別の目の予想は6点：写真の質の限界を見てほしい）
+- W. ICE CREAM FACTORY（修正）wice-20261229-0210 https://karistock5.omise-hp-mihon.pages.dev/wice/ 確認札8（帯の記号は図形に、溶けかけ・白飛び・非常口の写る写真を外し完成品はりんご×なす・チョコ×マシュマロ・コーンだけ、写真のない味は写真なしで名前＋素材の小写真、確認札①は番号を書かない、キッズは価格なしで札③で質問、札⑧を実物に合わせた、切り替えの仕掛けはやめた）
