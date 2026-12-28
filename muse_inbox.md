@@ -1213,3 +1213,7 @@
 - 北浦豆腐店（新規）tenjin-20261228-2133 https://karistock4.omise-hp-mihon.pages.dev/tenjin/ 確認札5
 - LABO.KAKAPO v7 kakapo-20261228-2133 https://karistock4.omise-hp-mihon.pages.dev/kakapo/ 確認札7
 - ブロートハイム v9 brotheim-20261228-2133 https://karistock4.omise-hp-mihon.pages.dev/brotheim/ 確認札5
+
+- 北浦豆腐店 r2 tenjin-20261228-2153 https://karistock4.omise-hp-mihon.pages.dev/tenjin/ 確認札5
+- LABO.KAKAPO v8 kakapo-20261228-2153 https://karistock4.omise-hp-mihon.pages.dev/kakapo/ 確認札7
+- ブロートハイム v10 brotheim-20261228-2153 https://karistock4.omise-hp-mihon.pages.dev/brotheim/ 確認札5
