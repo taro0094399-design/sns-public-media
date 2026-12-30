@@ -1,0 +1,94 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0B0B0B;font-family:"Noto Sans CJK JP",sans-serif;color:#fff}
+:root{--g:#CBA65C}
+.frame{position:absolute;left:36px;right:36px;top:200px;bottom:380px;border:2px solid rgba(203,166,92,.3)}
+.hd{position:absolute;left:0;right:0;top:240px;display:flex;justify-content:center;align-items:center;gap:14px;font-size:30px;font-weight:700;color:#bfb7a6}
+.hd img{width:44px;height:44px;background:#fff;border-radius:9px;padding:5px}
+.sc{position:absolute;left:90px;right:150px;top:330px;bottom:440px;opacity:0}
+.serif{font-family:"Noto Serif CJK JP",serif;font-weight:900}
+.g{color:var(--g)}
+h1{font-size:104px;line-height:1.2}
+h2{font-size:76px;line-height:1.25}
+.sub{font-size:48px;font-weight:700;line-height:1.55;color:#efe8da;margin-top:26px}
+.card{background:#fff;color:#202124;border-radius:24px;padding:28px 32px;font-size:38px;line-height:1.5}
+.card .nm{display:flex;align-items:center;gap:14px;font-weight:700;font-size:32px}
+.card .av{width:56px;height:56px;border-radius:50%;background:#c9c2b4;flex:none}
+.st{color:#F4B400;font-size:36px;letter-spacing:2px}
+.st i{color:#d6d6d6;font-style:normal}
+.rp{margin-top:16px;background:#f1f3f4;border-radius:14px;padding:16px 20px;font-size:34px;color:#3c4043}
+.rp b{display:block;font-size:26px;color:#5f6368;margin-bottom:4px}
+.tagm{display:inline-block;font-size:24px;color:#9aa0a6;margin-top:6px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+.lab{font-size:40px;font-weight:900;text-align:center;margin-bottom:16px}
+.cols .card{font-size:32px;padding:22px 20px}
+.cols .card .nm{font-size:30px}.cols .card .av{width:44px;height:44px}
+.cols .st{font-size:32px}
+.cols .rp{font-size:29px}
+.none{margin-top:16px;border:3px dashed #c9c2b4;border-radius:14px;padding:14px 18px;font-size:29px;color:#9aa0a6;text-align:center}
+.chk{list-style:none;margin-top:36px}
+.chk li{font-size:46px;font-weight:700;line-height:1.4;padding:18px 0 18px 84px;position:relative;border-bottom:2px solid rgba(203,166,92,.25)}
+.chk li .bx{position:absolute;left:0;top:20px;width:56px;height:56px;border:4px solid var(--g);border-radius:12px}
+.chk li .bx:after{content:"";position:absolute;left:14px;top:4px;width:16px;height:30px;border-right:7px solid var(--g);border-bottom:7px solid var(--g);transform:rotate(45deg);opacity:var(--k,0)}
+.dm{margin-top:50px;background:var(--g);color:#0B0B0B;border-radius:28px;padding:40px 36px;text-align:center}
+.dm small{display:block;font-size:40px;font-weight:700}
+.dm b{display:block;font-size:120px;font-weight:900;line-height:1.2}
+.dm span{display:block;font-size:40px;font-weight:900}
+.acc{font-size:40px;font-weight:700;color:var(--g);margin-top:34px;text-align:center}
+.note{font-size:28px;color:#8f887a;margin-top:22px}
+.bar{position:absolute;left:36px;right:36px;bottom:380px;height:6px;background:rgba(203,166,92,.25)}
+.bar i{display:block;height:100%;background:var(--g);width:0}
+</style></head><body>
+<div class="frame"></div>
+<div class="hd"><img src="logo.png">クチコミおまかせ｜お店のホームページ制作</div>
+
+<div class="sc" id="s1">
+ <h1 class="serif">口コミ、<br><span class="g">返信して<br>ますか？</span></h1>
+ <div class="card" style="margin-top:60px" id="c1"><div class="nm"><span class="av"></span>口コミ（イメージ）</div><div class="st">★★★★<i>★</i></div>雰囲気が良くて、また来たいです。<div class="none" style="margin-top:14px">オーナーからの返信：まだありません</div></div>
+</div>
+
+<div class="sc" id="s2">
+ <h2 class="serif">返信がある店と、<br><span class="g">ない店。</span></h2>
+ <div class="cols">
+  <div><p class="lab g">返信あり</p><div class="card"><div class="nm"><span class="av"></span>お客様A</div><div class="st">★★★★★</div>また行きます！<div class="rp"><b>オーナーからの返信</b>ありがとうございます。またお待ちしています。</div></div></div>
+  <div><p class="lab" style="color:#bfb7a6">返信なし</p><div class="card"><div class="nm"><span class="av"></span>お客様B</div><div class="st">★★★★★</div>また行きます！<div class="none">返信なし</div></div></div>
+ </div>
+ <p class="sub" id="s2t">見比べられたとき、<br>選ばれ方が変わることがあります。</p><p class="note">※画面はイメージです。</p>
+</div>
+
+<div class="sc" id="s3">
+ <h2 class="serif">特に<span class="g">★1〜3</span>への<br>返信は、</h2>
+ <div class="card" style="margin-top:36px"><div class="nm"><span class="av"></span>お客様C</div><div class="st">★★<i>★★★</i></div>料理が出てくるまで少し待ちました。<div class="rp" id="rp3"><b>オーナーからの返信</b>お待たせしてしまい申し訳ありません。週末の昼は混み合うため、ご予約いただくとご案内がスムーズです。</div></div>
+ <p class="sub" id="s3t"><span class="g">次のお客様への説明</span>になります。</p><p class="note">※画面はイメージです。</p>
+</div>
+
+<div class="sc" id="s4">
+ <h2 class="serif">まずは<span class="g">直近5件</span>に、<br>一言ずつ。</h2>
+ <ul class="chk"><li><span class="bx"></span>1件目</li><li><span class="bx"></span>2件目</li><li><span class="bx"></span>3件目</li><li><span class="bx"></span>4件目</li><li><span class="bx"></span>5件目</li></ul>
+ <p class="note">※画面はイメージです。実在のお店・口コミではありません。</p>
+</div>
+
+<div class="sc" id="s5">
+ <h2 class="serif">どこから直せばいいか、<br><span class="g">無料で診断します。</span></h2>
+ <div class="dm"><small>DMで</small><b>「診断」</b><span>と送ってください</span></div>
+ <p class="acc">@kuchikomiomakase.hp</p>
+</div>
+<div class="bar"><i id="pb"></i></div>
+<script>
+const D=25, S=[['s1',0,2.6],['s2',2.6,9.4],['s3',9.4,16.2],['s4',16.2,21.2],['s5',21.2,25]];
+const cl=(x)=>Math.max(0,Math.min(1,x)), ez=x=>1-Math.pow(1-cl(x),3);
+window.render=t=>{
+ for(const [id,a,b] of S){const e=document.getElementById(id);
+  let o= t<a||t>=b?0: Math.min(cl((t-a)/0.35), id==='s5'?1:cl((b-t)/0.3));
+  if(id==='s1'&&t<0.35)o=1; // 最初のフレームから見える（表紙・サムネ用）
+  e.style.opacity=o; e.style.transform=`translateY(${(1-ez((t-a)/0.45))*40}px)`;}
+ document.getElementById('pb').style.width=(t/D*100)+'%';
+ document.getElementById('c1').style.opacity=cl((t-0.5)/0.4);
+ document.getElementById('s2t').style.opacity=cl((t-4.6)/0.4);
+ document.getElementById('rp3').style.opacity=cl((t-11.0)/0.4);
+ document.getElementById('s3t').style.opacity=cl((t-12.6)/0.4);
+ document.querySelectorAll('#s4 .bx').forEach((b,i)=>b.style.setProperty('--k',cl((t-(17.2+i*0.6))/0.2)));
+ const d=document.querySelector('.dm'); const p=1+0.012*Math.sin(Math.max(0,t-22)*4); d.style.transform=`scale(${t>22?p:1})`;
+};
+render(0);
+</script></body></html>
